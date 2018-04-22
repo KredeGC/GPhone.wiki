@@ -15,4 +15,4 @@ You can also get the panel types using `GPnl.GetTypes()`.
 The animation can be a string pointing to a predefined animation or a function.
 `frame` is the frame, `time` is the number of seconds the animations runs, `anim` is the animation and `stop` is a callback function for when the animation has ended.
 
-[Continue to Panel types](https://github.com/KredeGC/GPhone/wiki/Panel-types)
+[Continue to Panel structure](https://github.com/KredeGC/GPhone/wiki/Panel-structure)
