@@ -34,3 +34,5 @@ Panel:OnRemove()              -- Called before this panel is removed (no panels 
 Panel:Hover()                 -- Called when the cursor moves over this panel (doesn't work for the moment)
 Panel:StopHover()             -- Called when the cursor moves out of this panel (doesn't work for the moment)
 ```
+
+[Continue to Panel types](https://github.com/KredeGC/GPhone/wiki/Panel-types)
