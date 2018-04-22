@@ -56,3 +56,5 @@ The html panel makes it easy to create browsers and Apps that rely on websites.
 Panel:Init( url )                              -- Needs to be called after setting the size of the panel
 dhtml = Panel:GetHTML()                        -- Returns the DHTML panel of this panel
 ```
+
+[Continue to GPhone Library](https://github.com/KredeGC/GPhone/wiki/GPhone-Library)
