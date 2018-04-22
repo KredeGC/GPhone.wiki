@@ -12,7 +12,7 @@ function APP.Run( frame, w, h )                   -- Called when the App is firs
         draw.RoundedBox( 0, 0, 0, w, h, Color( 200, 200, 200, 255 ) )
     end
     
-    local button = GPnl.AddPanel( frame, "button" ) -- Creates a panel of type "button"
+    local button = GPnl.AddPanel( frame, "panel" ) -- Creates a panel of type "panel"
     button:SetPos( 32, 32 )
     button:SetSize( w - 64, 64 )
     button.Color = Color( 0, 255, 0 ) -- Green color
