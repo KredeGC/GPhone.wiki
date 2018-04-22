@@ -28,7 +28,7 @@ Likewise there are also a few callback functions that you are encouraged to over
 ```lua
 Panel:Paint( x, y, w, h )     -- Function to draw on the panel (x and y are not needed unless you change the viewport)
 Panel:OnClick( bool )         -- Called when the user clicks on this panel (the bool is true if the key was held)
-Panel:OnScroll( num )         -- Called when the user scrolls with his mouse (only called on scroll and html panels)
+Panel:OnScroll( num )         -- Called when the user scrolls with his mouse
 Panel:OnRemove()              -- Called before this panel is removed (no panels are removed at this point)
 
 Panel:Hover()                 -- Called when the cursor moves over this panel (doesn't work for the moment)
