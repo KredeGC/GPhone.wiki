@@ -8,7 +8,7 @@ The frame is very useful when you want to easily open new tabs/windows in an App
 The root panel is a frame-type panel.
 ```lua
 tab = Panel:AddTab( name, type )               -- Adds a tab to the frame with a unique name
-tabs = Panel:GetTabs()                         -- Gets a list of available tabs
+tabs = Panel:GetTabs()                         -- Returns a list of available tabs
 Panel:OpenTab( name, time, newanim, oldanim )  -- Opens a specific tab. Can be given an animation for the new tab and old tab
 ```
 
@@ -17,7 +17,7 @@ The toggle panel is useful when you want to make a checkbox-like panel.
 It is styled like the default toggle in an iPhone.
 ```lua
 Panel:SetToggle( bool )                        -- Sets the state of the toggle
-bool = Panel:GetToggle()                       -- Gets the state of the toggle
+bool = Panel:GetToggle()                       -- Returns the state of the toggle
 ```
 It also has a callback function for.
 ```lua
@@ -37,17 +37,22 @@ The textentry is a preset for, you guessed it, a textfield.
 It comes prepackaged with all the features you would need.
 ```lua
 Panel:SetText( string )                        -- Sets the current text
-string = Panel:GetText()                       -- Gets the current text
+string = Panel:GetText()                       -- Returns the current text
 
-Panel:SetFont( font )                          -- 
-font = Panel:GetFont()                         -- 
+Panel:SetFont( font )                          -- Sets the font
+font = Panel:GetFont()                         -- Returns the font
 ```
 The textentry also has 3 callback functions.
 ```lua
-OnEnter( string )                              -- Called when the player presses enter
-OnChange( string )                             -- Called when the textinput changes
-OnEnter()                                      -- Called when the player cancels the input
+Panel:OnEnter( string )                        -- Called when the player presses enter
+Panel:OnChange( string )                       -- Called when the textinput changes
+Panel:OnEnter()                                -- Called when the player cancels the input
 
 ```
 
-## `html` has an HTML-panel when initialized, also has a non-overridable scroll function. `Init()` needs to be called after setting the size of the panel.
+## `html`
+The html panel makes it easy to create browsers and Apps that rely on websites.
+```lua
+Panel:Init( url )                              -- Needs to be called after setting the size of the panel
+dhtml = Panel:GetHTML()                        -- Returns the DHTML panel of this panel
+```
