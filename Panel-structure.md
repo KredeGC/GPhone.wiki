@@ -20,6 +20,7 @@ w,h = Panel:GetSize()         -- Returns the width and height of the panel
 Panel:Clear()                 -- Removes all children from the panel
 Panel:Remove()                -- Removes this panel
 
+Panel:SetParent( parent )     -- Sets the panel's parent
 parent = Panel:Getparent()    -- Returns the parent of the panel
 child = Panel:GetChildren()   -- Returns all the children from the panel
 ```
