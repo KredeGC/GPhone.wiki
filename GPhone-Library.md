@@ -1,0 +1,40 @@
+The GPhone library is primarily used to make it easier for developers when creating Apps and dependencies.
+Listed below are some variables that you should NOT change, but you can return if you want to.
+```lua
+GPhone.Width                                      -- The width of the screen (int)
+GPhone.Height                                     -- The height of the screen (int)
+
+GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
+```
+Listed below are a few useful functions you can use inside or outside an App.
+```lua
+GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time
+
+GPhone.SaveData( key, value )                     -- Save the data with the specific key
+GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or def if nothing was found
+
+GPhone.RunApp( name )                             -- Run the app with the specific name
+GPhone.StopApp( name )                            -- Stop the app with the specific name
+
+GPhone.FocusApp( name )                           -- Focus the app with the specific name
+GPhone.FocusHome()                                -- Focus the home screen
+
+GPhone.InstallApp( name )                         -- Install the specific app
+GPhone.UninstallApp( name )                       -- Uninstalls the app
+
+GPhone.InputText( enter, change, cancel, text )   -- Start a text-input with enter, change and cancel functions
+GPhone.CloseInput()                               -- Close the text-input (doesn't call the cancel function)
+string = GPhone.GetInputText()                    -- Get the text from the text-input
+
+GPhone.StartMusic( url )                          -- Start playing music from the URL
+GPhone.StopMusic()                                -- Stop any playing music
+GPhone.ToggleMusic( play )                        -- Pause or play music
+GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
+table = GPhone.GetMusic()                         -- Returns a table containing data for the music
+
+GPhone.DownloadApp( url )                         -- Downloads an app from the specified URL
+GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with size
+GPhone.GetImage( url )                            -- Gets the downloaded image or a callback texture if not found
+
+GPhone.Debug( message, spam, error )              -- Prints a message to console
+```
