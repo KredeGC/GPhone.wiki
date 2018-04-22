@@ -1,0 +1,53 @@
+## `panel`
+The default panel has nothing special to it.
+It purely uses the default functions and callbacks without any addition.
+This also means that it is the best panel to override as you don't need to care about unnecessary functions.
+
+## `frame`
+The frame is very useful when you want to easily open new tabs/windows in an App.
+The root panel is a frame-type panel.
+```lua
+tab = Panel:AddTab( name, type )               -- Adds a tab to the frame with a unique name
+tabs = Panel:GetTabs()                         -- Gets a list of available tabs
+Panel:OpenTab( name, time, newanim, oldanim )  -- Opens a specific tab. Can be given an animation for the new tab and old tab
+```
+
+## `toggle`
+The toggle panel is useful when you want to make a checkbox-like panel.
+It is styled like the default toggle in an iPhone.
+```lua
+Panel:SetToggle( bool )                        -- Sets the state of the toggle
+bool = Panel:GetToggle()                       -- Gets the state of the toggle
+```
+It also has a callback function for.
+```lua
+Panel:OnChange( bool )                         -- Called when the user clicks on the toggle
+```
+
+## `scroll`
+The scroll panel is useful when an App contains many panels bunked on top of each other.
+The panel scrolls it's child panels when `OnScroll( num )` is called.
+```lua
+Panel:SetScrollSpeed( float )                  -- Sets the scrolling speed of the panel
+float = Panel:GetScrollSpeed()                 -- Sets the scrolling speed of the panel
+```
+
+## `textentry`
+The textentry is a preset for, you guessed it, a textfield.
+It comes prepackaged with all the features you would need.
+```lua
+Panel:SetText( string )                        -- Sets the current text
+string = Panel:GetText()                       -- Gets the current text
+
+Panel:SetFont( font )                          -- 
+font = Panel:GetFont()                         -- 
+```
+The textentry also has 3 callback functions.
+```lua
+OnEnter( string )                              -- Called when the player presses enter
+OnChange( string )                             -- Called when the textinput changes
+OnEnter()                                      -- Called when the player cancels the input
+
+```
+
+## `html` has an HTML-panel when initialized, also has a non-overridable scroll function. `Init()` needs to be called after setting the size of the panel.
