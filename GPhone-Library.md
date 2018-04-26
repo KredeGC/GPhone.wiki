@@ -3,28 +3,29 @@ Listed below are some variables that you should NOT change, but you can return i
 ```lua
 GPhone.Width                                      -- The width of the screen (int)
 GPhone.Height                                     -- The height of the screen (int)
+GPhone.Ratio                                      -- The width divided by height (float)
 
 GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
 ```
 Listed below are a few useful functions you can use inside or outside an App.
 ```lua
-GPhone.SaveData( key, value )                     -- Save the data with the specific key
+GPhone.SaveData( key, value )                     -- Save data with the specific key
 GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or def if nothing was found
 
-GPhone.RunApp( name )                             -- Run the app with the specific name
-GPhone.StopApp( name )                            -- Stop the app with the specific name
+GPhone.RunApp( name )                             -- Run the app with the name
+GPhone.StopApp( name )                            -- Stop the app with the name
 
-GPhone.FocusApp( name )                           -- Focus the app with the specific name
+GPhone.FocusApp( name )                           -- Focus a specific app
 GPhone.FocusHome()                                -- Focus the home screen
 
-GPhone.InstallApp( name )                         -- Install the specific app
-GPhone.UninstallApp( name )                       -- Uninstalls the app
+GPhone.InstallApp( name )                         -- Install an app
+GPhone.UninstallApp( name )                       -- Uninstall an app
 
 GPhone.InputText( enter, change, cancel, text )   -- Start a text-input with enter, change and cancel functions
 GPhone.CloseInput()                               -- Close the text-input (doesn't call the cancel function)
 string = GPhone.GetInputText()                    -- Get the text from the text-input
 
-GPhone.StartMusic( url )                          -- Start playing music from the URL
+GPhone.StartMusic( url )                          -- Start playing music from the URL provided
 GPhone.StopMusic()                                -- Stop any playing music
 GPhone.ToggleMusic( play )                        -- Pause or play music
 GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
@@ -33,9 +34,9 @@ table = GPhone.GetMusic()                         -- Returns a table containing 
 GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time (WIP)
 mat = GPhone.RenderCamera( fov, front, callback ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
-GPhone.DownloadApp( url )                         -- Downloads an app from the specified URL
-GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with size
-GPhone.GetImage( url )                            -- Gets the downloaded image or a callback texture if not found
+GPhone.DownloadApp( url )                         -- Downloads an app from the provided URL
+GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with given size and stylesheet
+GPhone.GetImage( url )                            -- Gets the downloaded image or a default texture if not found
 
 GPhone.Debug( message, spam, error )              -- Prints a message to console
 ```
