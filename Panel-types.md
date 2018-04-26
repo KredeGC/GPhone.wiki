@@ -1,6 +1,6 @@
 ## The root panel
 The root panel is an extension of the `frame` panel.
-Every app has a root/default panel that every additional panel is attached to.
+Every app has a root/default panel that all additional panels are attached to.
 ```lua
 Panel:SetFullScreen( bool )                    -- Sets the fullscreen state of the app
 bool = Panel:GetFullScreen()                   -- Returns whether the app is in fullscreen
