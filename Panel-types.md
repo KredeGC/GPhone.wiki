@@ -5,11 +5,19 @@ This also means that it is the best panel to override as you don't need to care 
 
 ## `frame`
 The frame is very useful when you want to easily open new tabs/windows in an App.
-The root panel is a frame-type panel.
+The root panel is an extended frame-type panel.
 ```lua
 tab = Panel:AddTab( name, type )               -- Adds a tab to the frame with a unique name
 tabs = Panel:GetTabs()                         -- Returns a list of available tabs
 Panel:OpenTab( name, time, newanim, oldanim )  -- Opens a specific tab. Can be given an animation for the new tab and old tab
+```
+
+## The root panel
+The root panel is an extension of the `frame` panel.
+Every app has a root/default panel that every additional panel is attached to.
+```lua
+Panel:SetFullScreen( bool )                    -- Sets the fullscreen state of the app
+bool = Panel:GetFullScreen()                   -- Returns whether the app is in fullscreen
 ```
 
 ## `toggle`
