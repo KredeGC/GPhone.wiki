@@ -5,7 +5,6 @@ The GPhone will automatically add it to the App-list once the map loads.
 APP.Name        = "TestApp"                       -- The name of the App
 APP.Author      = "TesterChester"                 -- The author's name
 APP.Negative    = false                           -- Whether the App should use negative top-colors or not
-APP.Fullscreen  = false                           -- Whether the App runs in fullscreen or not
 APP.Icon        = "https://example.com/icon.png"  -- The icon. Can point to a local file or an online file
 function APP.Run( frame, w, h )                   -- Called when the App is first opened (frame, width, height)
     function frame:Paint( x, y, w, h )
