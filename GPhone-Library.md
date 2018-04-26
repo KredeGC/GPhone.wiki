@@ -8,8 +8,6 @@ GPhone.CursorEnabled                              -- Whether the cursor is enabl
 ```
 Listed below are a few useful functions you can use inside or outside an App.
 ```lua
-GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time
-
 GPhone.SaveData( key, value )                     -- Save the data with the specific key
 GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or def if nothing was found
 
@@ -31,6 +29,9 @@ GPhone.StopMusic()                                -- Stop any playing music
 GPhone.ToggleMusic( play )                        -- Pause or play music
 GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
 table = GPhone.GetMusic()                         -- Returns a table containing data for the music
+
+GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time (WIP)
+mat = GPhone.RenderCamera( fov, front, callback ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
 GPhone.DownloadApp( url )                         -- Downloads an app from the specified URL
 GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with size
