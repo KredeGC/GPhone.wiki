@@ -5,6 +5,7 @@ GPhone.Width                                      -- The width of the screen (in
 GPhone.Height                                     -- The height of the screen (int)
 GPhone.Ratio                                      -- The width divided by height (float)
 
+GPhone.CursorPos                                  -- A table with 'x' and 'y' coordinates of the cursor position
 GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
 ```
 Listed below are a few useful functions you can use inside or outside an App.
