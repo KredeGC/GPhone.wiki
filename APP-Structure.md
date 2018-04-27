@@ -1,6 +1,6 @@
 The APP structure is a table containing essential information about a given App.
 Apps can either be added using the `GP.AddApp( name, APP )` function or by placing the app in the `/gpapps/` folder.
-Below are some values which need to be filled in before the app is added
+Below are some keys which need to be filled, otherwise the apploader will not add it.
 
 ```lua
 APP.Name                                 -- The name of the App which will be displayed in the AppStore
