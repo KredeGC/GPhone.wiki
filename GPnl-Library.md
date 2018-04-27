@@ -2,7 +2,7 @@ The GPnl library contains the fundamental functions for creating panels for an A
 Currently the library consists of 3 functions:
 `GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)` and `GPnl.GetTypes()`.
 
-`GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the parent panel. Currently there are 6 types of panels:
+`GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the parent panel. A short summary of each panel-type is written here
 * `panel` is the most basic panel with nothing changed. This is the best panel to use if you want to customize it fully.
 * `frame` has a few functions that make it easy to switch windows. `AddTab(name, type)` and `OpenTab(name, time, newanim, oldanim)`.
 * `toggle` has a default Paint function and calls `OnChange()` when clicked.
