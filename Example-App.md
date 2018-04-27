@@ -1,4 +1,4 @@
-Let's imagine the following code is placed in "garrysmod/addons/myapp/gpapps/testapp.lua".
+Let's imagine the following code is placed in "garrysmod/addons/myapp/lua/gpapps/testapp.lua".
 The GPhone will automatically add it to the App-list once the map loads.
 
 ```lua
