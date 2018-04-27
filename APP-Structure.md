@@ -20,3 +20,5 @@ function APP.Run( frame, w, h )                   -- Called when the App is firs
 function APP.Think( frame, w, h )                 -- Called every time the SWEP.Think function is called (Prediction is removed)
 function APP.Stop( frame )                        -- Called when the App is closed entirely
 ```
+
+[Continue to Panel types](https://github.com/KredeGC/GPhone/wiki/Panel-types)
