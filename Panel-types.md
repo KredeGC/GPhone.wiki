@@ -1,5 +1,5 @@
 ## The root panel
-The root panel is an extension of the `frame` panel.
+The root panel is an extension of the [`frame`](https://github.com/KredeGC/GPhone/wiki/Panel-types#frame) panel.
 Every app has a root/default panel that all additional panels are attached to.
 ```lua
 Panel:SetFullScreen( bool )                    -- Sets the fullscreen state of the app
