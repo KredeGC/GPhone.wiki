@@ -13,7 +13,7 @@ APP.Author                               -- The name of the author
 APP.Negative                             -- Whether the App should use negative top-colors or not
 ```
 
-An app wouldn't really be worth it without some functions to be run, right?
+An app wouldn't really be worth it without some functions to be called, right?
 Down below are some functions that you are encouraged to override.
 ```lua
 function APP.Run( frame, w, h )          -- Called when the App is first opened (root-panel, width, height)
