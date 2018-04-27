@@ -21,4 +21,4 @@ function APP.Think( frame, w, h )                 -- Called every time the SWEP.
 function APP.Stop( frame )                        -- Called when the App is closed entirely
 ```
 
-[Continue to Panel types](https://github.com/KredeGC/GPhone/wiki/Panel-types)
+[Continue to GPnl Library](https://github.com/KredeGC/GPhone/wiki/GPnl-Library)
