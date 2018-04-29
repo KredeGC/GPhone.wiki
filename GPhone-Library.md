@@ -26,7 +26,7 @@ GPhone.InputText( enter, change, cancel, text )   -- Start a text-input with ent
 GPhone.CloseInput()                               -- Close the text-input (doesn't call the cancel function)
 string = GPhone.GetInputText()                    -- Get the text from the text-input
 
-GPhone.StartMusic( url )                          -- Start playing music from the URL provided
+GPhone.StartMusic( url )                          -- Start playing music from the URL/path provided
 GPhone.StopMusic()                                -- Stop any playing music
 GPhone.ToggleMusic( play )                        -- Pause or play music
 GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
