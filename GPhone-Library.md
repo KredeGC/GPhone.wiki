@@ -13,6 +13,8 @@ Listed below are a few useful functions you can use inside or outside an App.
 GPhone.SaveData( key, value )                     -- Save data with the specific key
 GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or def if nothing was found
 
+x,y = GPhone.GetCursorPos()                       -- Returns the x and y coordinates of the cursor.
+
 GPhone.RunApp( name )                             -- Run the app with the name
 GPhone.StopApp( name )                            -- Stop the app with the name
 
