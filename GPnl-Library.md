@@ -9,6 +9,7 @@ Currently the library consists of 3 functions:
 * `scroll` is used when creating scrollable objects and has a default `OnScroll()` function.
 * `textentry` is a preset for an editable text-field. Has a few callback functions like `OnEnter(value)`, `OnChange(value)` and `OnCancel()`.
 * `html` has an HTML-panel when initialized, also has a default scroll function. `Init()` needs to be called after setting the size of the panel.
+
 You can also get the panel types using `GPnl.GetTypes()`.
 
 `GPnl.DoAnimation(frame, time, anim, stop)` will perform an animation on the given panel.
