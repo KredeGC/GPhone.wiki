@@ -4,8 +4,9 @@ Listed below are some variables that you should NOT change, but you can return i
 GPhone.Width                                      -- The width of the screen (int)
 GPhone.Height                                     -- The height of the screen (int)
 GPhone.Ratio                                      -- The width divided by height (float)
+GPhone.Resolution                                 -- The screen height divided by 830 (float)
 
-GPhone.CursorPos                                  -- A table with 'x' and 'y' coordinates of the cursor position
+GPhone.CursorPos                                  -- Returns the "real" x and y coordinates. This is the same number across all resolutions, it is recommended to use GPhone.GetCursorPos() instead.
 GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
 ```
 Listed below are a few useful functions you can use inside or outside an App.
