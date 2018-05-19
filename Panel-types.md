@@ -59,7 +59,7 @@ Panel:OnEnter()                                -- Called when the player cancels
 ```
 
 ## `html`
-The html panel makes it easy to create browsers and Apps that rely on websites.
+The html panel makes it easy to create browsers and Apps that rely on websites. After setting the size of the panel you should call the `Init()` function. Resizing the panel can lead to some funky results.
 ```lua
 Panel:Init( url )                              -- Needs to be called after setting the size of the panel
 dhtml = Panel:GetHTML()                        -- Returns the DHTML panel of this panel
