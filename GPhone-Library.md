@@ -9,7 +9,7 @@ GPhone.Resolution                                 -- The screen-height divided b
 GPhone.CursorPos                                  -- Returns the "real" x and y coordinates. This is the same number across all resolutions, it is recommended to use GPhone.GetCursorPos() instead.
 GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
 ```
-Listed below are a few useful functions you can use inside or outside an App.
+Listed below are a few useful functions you are encouraged to use inside or outside your App.
 ```lua
 GPhone.SaveData( key, value )                     -- Save data with the specific key
 GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or def if nothing was found
@@ -28,6 +28,8 @@ GPhone.UninstallApp( name )                       -- Uninstall an app
 GPhone.InputText( enter, change, cancel, text )   -- Start a text-input with enter, change and cancel functions
 GPhone.CloseInput()                               -- Close the text-input (doesn't call the cancel function)
 string = GPhone.GetInputText()                    -- Get the text from the text-input
+GPhone.SetCaretPos( pos )                         -- Sets the position of the caret
+pos = GPhone.GetCaretPos()                        -- Returns the position of the caret
 
 GPhone.StartMusic( url )                          -- Start playing music from the URL/path provided
 GPhone.StopMusic()                                -- Stop any playing music
