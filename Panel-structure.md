@@ -27,7 +27,7 @@ child = Panel:GetChildren()   -- Returns all the children from the panel
 Likewise there are also a few callback functions that you are encouraged to override:
 ```lua
 Panel:Paint( x, y, w, h )     -- Function to draw on the panel (x and y are not needed unless you change the viewport)
-Panel:OnClick( bool )         -- Called when the user clicks on this panel (the bool is true if the key was held)
+Panel:OnClick( bool )         -- Called when the user clicks or hold-clicks on this panel
 Panel:OnScroll( num )         -- Called when the user scrolls with his mouse
 Panel:OnRemove()              -- Called before this panel is removed (no panels are removed at this point)
 
