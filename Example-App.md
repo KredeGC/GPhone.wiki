@@ -1,5 +1,6 @@
 Let's imagine the following code is placed in `garrysmod/addons/myfirstapp/lua/gpapps/testapp.lua`.
 The GPhone will automatically add it to the App-list once the map loads.
+
 You can also place it in `garrysmod/data/gphone/apps/testapp.txt`, though you'll have to enable the ConVar `gphone_csapp` first.
 
 ```lua
