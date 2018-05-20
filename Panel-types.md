@@ -13,7 +13,7 @@ This also means that it is the best panel to override as you don't need to care 
 
 ## `frame`
 The frame is very useful when you want to easily open new tabs/windows in an App.
-The [`root`](https://github.com/KredeGC/GPhone/wiki/Panel-types#the-root-panel) panel is an extended frame-type panel.
+The [root](https://github.com/KredeGC/GPhone/wiki/Panel-types#the-root-panel) panel is an extended frame-type panel.
 ```lua
 tab = Panel:AddTab( name, type )               -- Adds a tab to the frame with a unique name
 tabs = Panel:GetTabs()                         -- Returns a list of available tabs
