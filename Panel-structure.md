@@ -22,7 +22,7 @@ Panel:Remove()                -- Removes this panel from it's parent
 
 Panel:SetParent( parent )     -- Sets the panel's parent
 parent = Panel:Getparent()    -- Returns the parent of the panel
-child = Panel:GetChildren()   -- Returns all the children from the panel
+child = Panel:GetChildren()   -- Returns all the children of the panel
 ```
 Likewise there are also a few callback functions that you are encouraged to override:
 ```lua
