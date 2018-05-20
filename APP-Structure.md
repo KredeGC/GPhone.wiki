@@ -18,6 +18,8 @@ Down below are some functions that you are encouraged to override.
 ```lua
 function APP.Run( frame, w, h, ratio )   -- Called when the App is first opened (root-panel, width, height, dp-ratio)
 function APP.Think( frame, w, h, ratio ) -- Called every time the SWEP.Think function is called (Prediction is removed)
+function APP.Focus( frame )              -- Called when the app gets focused
+function APP.OnFocus( frame )            -- Called when the app gets unfocused
 function APP.Stop( frame )               -- Called when the App is closed entirely
 ```
 
