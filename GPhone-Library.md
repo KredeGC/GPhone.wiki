@@ -1,13 +1,13 @@
 The GPhone library is primarily used to make it easier for developers when creating Apps and dependencies.
 Listed below are some variables that you should NOT change, but you can return if you want to.
 ```lua
-GPhone.Width                                      -- The width of the screen (float)
-GPhone.Height                                     -- The height of the screen (float)
-GPhone.Ratio                                      -- The width divided by height (float)
-GPhone.Resolution                                 -- The screen-height divided by 830 (float)
+GPhone.Width                                      -- The width of the screen
+GPhone.Height                                     -- The height of the screen
+GPhone.Ratio                                      -- The width divided by height
+GPhone.Resolution                                 -- The screen-height divided by 830
 
 GPhone.CursorPos                                  -- Returns the "real" x and y coordinates. Use GPhone.GetCursorPos() instead to support all resolutions.
-GPhone.CursorEnabled                              -- Whether the cursor is enabled (boolean)
+GPhone.CursorEnabled                              -- Whether the cursor is enabled
 ```
 Listed below are a few useful functions you can easily use inside or outside your App.
 ```lua
