@@ -12,7 +12,7 @@ Currently the library consists of 4 functions:
 
 If you want to add a custom panel-type you can use `GPnl.AddType(name, func)`. `name` is the name of the panel-type. `func` is the function that will be called every time a panel with that type is created and has `panel` as the first and only argument. This function can only be called once per name/session and cannot override other panel-types. Once it's initialized you'll need to restart the map for any changes to take effect.
 
-You can also get the panel types using `GPnl.GetTypes()`.
+You can also get all panel-types using `GPnl.GetTypes()`.
 
 `GPnl.DoAnimation(frame, time, anim, stop)` will perform an animation on the given panel.
 The animation can be a string pointing to a predefined animation or a function.
