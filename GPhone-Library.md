@@ -49,3 +49,8 @@ GPhone.GetImage( url )                             -- Gets the downloaded image 
 
 GPhone.Debug( message, spam, error )               -- Prints a message to console
 ```
+These function are for features that can cause errors for the client. These function also open the bugreporter if the client has `gphone_report` enabled.
+```lua
+GPhone.Debug( message, spam, error )               -- Prints an error to console and log.
+GPhone.DebugFunction( func, ... )                  -- Calls `func`, if it errors it prints it to the log without causing graphical glitches. Can take any amount of arguments
+```
