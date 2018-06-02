@@ -37,8 +37,11 @@ GPhone.ToggleMusic( play )                        -- Pause or play music
 GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
 table = GPhone.GetMusic()                         -- Returns a table containing data for the music
 
+GPhone.EnableSelfie( bool )                       -- Enable selfie-mode. Thirdperson arm stretches forward
+bool = GPhone.SelfieEnabled()                     -- Whether selfie-mode is enabled or not.
+
 GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time (WIP)
-mat = GPhone.RenderCamera( fov, front, callback ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
+mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
 GPhone.DownloadApp( url )                         -- Downloads an app from the provided URL
 GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with given size and stylesheet
