@@ -46,8 +46,6 @@ mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the ca
 GPhone.DownloadApp( url )                          -- Downloads an app from the provided URL
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
-
-GPhone.Debug( message, spam, error )               -- Prints a message to console
 ```
 These function are for features that can cause errors for the client. Both functions also open the bugreporter if the client has `gphone_report` enabled.
 ```lua
