@@ -1,51 +1,51 @@
 The GPhone library is primarily used to make it easier for developers when creating Apps and dependencies.
 Listed below are some variables that you should NOT change, but you can return if you want to.
 ```lua
-GPhone.Width                                      -- The width of the screen
-GPhone.Height                                     -- The height of the screen
-GPhone.Ratio                                      -- The width divided by height
-GPhone.Resolution                                 -- The screen-height divided by 830
+GPhone.Width                                       -- The width of the screen
+GPhone.Height                                      -- The height of the screen
+GPhone.Ratio                                       -- The width divided by height
+GPhone.Resolution                                  -- The screen-height divided by 830
 
-GPhone.CursorPos                                  -- Returns the "real" x and y coordinates. Use GPhone.GetCursorPos() instead to support all resolutions.
-GPhone.CursorEnabled                              -- Whether the cursor is enabled
+GPhone.CursorPos                                   -- Returns the "real" x and y coordinates. Use GPhone.GetCursorPos() instead to support all resolutions.
+GPhone.CursorEnabled                               -- Whether the cursor is enabled
 ```
 Listed below are a few useful functions you can easily use inside or outside your App.
 ```lua
-GPhone.SaveData( key, value )                     -- Save data with the specific key
-GPhone.GetData( key, def )                        -- Retrieve the data with the specific key or 'def' if nothing was found
+GPhone.SaveData( key, value )                      -- Save data with the specific key
+GPhone.GetData( key, def )                         -- Retrieve the data with the specific key or 'def' if nothing was found
 
-x,y = GPhone.GetCursorPos()                       -- Returns the x and y coordinates of the cursor.
+x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
 
-GPhone.RunApp( name )                             -- Run the app with the name
-GPhone.StopApp( name )                            -- Stop the app with the name
+GPhone.RunApp( name )                              -- Run the app with the name
+GPhone.StopApp( name )                             -- Stop the app with the name
 
-GPhone.FocusApp( name )                           -- Focus a specific app
-GPhone.FocusHome()                                -- Focus the home screen
+GPhone.FocusApp( name )                            -- Focus a specific app
+GPhone.FocusHome()                                 -- Focus the home screen
 
-GPhone.InstallApp( name )                         -- Install an app
-GPhone.UninstallApp( name )                       -- Uninstall an app
+GPhone.InstallApp( name )                          -- Install an app
+GPhone.UninstallApp( name )                        -- Uninstall an app
 
-GPhone.InputText( enter, change, cancel, text )   -- Start a text-input with enter, change and cancel functions
-GPhone.CloseInput()                               -- Close the text-input (doesn't call the cancel function)
-string = GPhone.GetInputText()                    -- Get the text from the text-input
-GPhone.SetCaretPos( pos )                         -- Sets the position of the caret
-pos = GPhone.GetCaretPos()                        -- Returns the position of the caret
+GPhone.InputText( enter, change, cancel, text )    -- Start a text-input with enter, change and cancel functions
+GPhone.CloseInput()                                -- Close the text-input (doesn't call the cancel function)
+string = GPhone.GetInputText()                     -- Get the text from the text-input
+GPhone.SetCaretPos( pos )                          -- Sets the position of the caret
+pos = GPhone.GetCaretPos()                         -- Returns the position of the caret
 
-GPhone.StartMusic( url )                          -- Start playing music from the URL/path provided
-GPhone.StopMusic()                                -- Stop any playing music
-GPhone.ToggleMusic( play )                        -- Pause or play music
-GPhone.ChangeVolume( vol )                        -- Change the music volume (0-1)
-table = GPhone.GetMusic()                         -- Returns a table containing data for the music
+GPhone.StartMusic( url )                           -- Start playing music from the URL/path provided
+GPhone.StopMusic()                                 -- Stop any playing music
+GPhone.ToggleMusic( play )                         -- Pause or play music
+GPhone.ChangeVolume( vol )                         -- Change the music volume (0-1)
+table = GPhone.GetMusic()                          -- Returns a table containing data for the music
 
-GPhone.EnableSelfie( bool )                       -- Enable selfie-mode. Thirdperson arm stretches forward
-bool = GPhone.SelfieEnabled()                     -- Whether selfie-mode is enabled or not.
+GPhone.EnableSelfie( bool )                        -- Enable selfie-mode. Thirdperson arm stretches forward
+bool = GPhone.SelfieEnabled()                      -- Whether selfie-mode is enabled or not.
 
-GPhone.Vibrate()                                  -- Makes the phone vibrate for a short time (WIP)
+GPhone.Vibrate()                                   -- Makes the phone vibrate for a short time (WIP)
 mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
-GPhone.DownloadApp( url )                         -- Downloads an app from the provided URL
-GPhone.DownloadImage( url, size, hack, css )      -- Downloads an image from the provided URL with given size and stylesheet
-GPhone.GetImage( url )                            -- Gets the downloaded image or a default texture if not found
+GPhone.DownloadApp( url )                          -- Downloads an app from the provided URL
+GPhone.DownloadImage( url, size, hack, css )       -- Downloads an image from the provided URL with given size and stylesheet
+GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 
-GPhone.Debug( message, spam, error )              -- Prints a message to console
+GPhone.Debug( message, spam, error )               -- Prints a message to console
 ```
