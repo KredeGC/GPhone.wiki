@@ -1,6 +1,6 @@
 ## The root panel
 The root panel is an extension of the [`frame`](https://github.com/KredeGC/GPhone/wiki/Panel-types#frame) panel.
-Every app has a root/default panel that all additional panels are attached to. Root panels cannot be created dynamically and are only created once per app.
+Every app has a root/default panel that all additional panels are attached to. Root panels cannot be created using `GPnl.AddPanel` and are only created once per app.
 ```lua
 Panel:SetFullScreen( bool )                    -- Sets the fullscreen state of the app
 bool = Panel:GetFullScreen()                   -- Returns whether the app is in fullscreen
