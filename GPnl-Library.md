@@ -1,6 +1,6 @@
 The GPnl library contains the fundamental functions for creating panels for an App.
 Currently the library consists of 3 functions:
-`GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)` and `GPnl.GetTypes()`.
+`GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)`, `GPnl.AddType(name, func)` and `GPnl.GetTypes()`.
 
 `GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the parent panel. A short summary of each panel-type is written here
 * `panel` is the most basic panel with nothing changed. This is the best panel to use if you want to customize it fully.
