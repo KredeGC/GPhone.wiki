@@ -1,5 +1,5 @@
 The GPnl library contains the fundamental functions for creating panels for an App.
-Currently the library consists of 3 functions:
+Currently the library consists of 4 functions:
 `GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)`, `GPnl.AddType(name, func)` and `GPnl.GetTypes()`.
 
 `GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the parent panel. A short summary of each panel-type is written here
@@ -9,6 +9,8 @@ Currently the library consists of 3 functions:
 * `scroll` is used when creating scrollable objects and has a default `OnScroll()` function.
 * `textentry` is a preset for an editable text-field. Has a few callback functions like `OnEnter(value)`, `OnChange(value)` and `OnCancel()`.
 * `html` has an HTML-panel when initialized, also has a default scroll function. `Init()` needs to be called after setting the size of the panel.
+
+If you want to add a custom panel-type you can use `GPnl.AddType(name, func)`. `name` is the name of the panel-type. `func` is the function that will be called every time a panel with that type is created and has `panel` as the first and only argument. This function can only be called once per name/session and cannot override other panel-types. Once it's initialized you'll need to restart the map for any changes to take effect.
 
 You can also get the panel types using `GPnl.GetTypes()`.
 
