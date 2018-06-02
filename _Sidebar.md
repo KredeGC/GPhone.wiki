@@ -2,6 +2,6 @@
 ### [APP Structure](https://github.com/KredeGC/GPhone/wiki/APP-Structure)
 ### [GPnl Library](https://github.com/KredeGC/GPhone/wiki/GPnl-Library)
 ### [Panel Structure](https://github.com/KredeGC/GPhone/wiki/Panel-structure)
-### [Panel Types](https://github.com/KredeGC/GPhone/wiki/Panel-types)
+### [Default panel-types](https://github.com/KredeGC/GPhone/wiki/Default-panel-types)
 ### [GPhone Library](https://github.com/KredeGC/GPhone/wiki/GPhone-Library)
 ### [Example App](https://github.com/KredeGC/GPhone/wiki/Example-App)
