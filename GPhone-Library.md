@@ -52,3 +52,5 @@ These function are for features that can cause errors for the client. Both funct
 GPhone.Debug( message, spam, error )               -- Prints an error to console and log.
 GPhone.DebugFunction( func, ... )                  -- Calls `func`. Prints any errors to the log without causing graphical glitches. Can take any amount of arguments
 ```
+
+[Continue to Hooks](https://github.com/KredeGC/GPhone/wiki/Hooks)
