@@ -11,7 +11,7 @@ GPhonePostRenderScreen (w,h)             -- Called after rendering the entire sc
 ```
 All hooks can be utilized via the default hook.Add command, like so
 ```lua
-hook.Add("GPhonePreRenderTopbar", "GTunesVisualizer", function(w, h) -- Draws a green background behind the Topbar
+hook.Add("GPhonePreRenderTopbar", "TopbarBackgroundTest", function(w, h) -- Draws a green background behind the Topbar
     surface.SetDrawColor(0, 255, 0, 255)
     surface.DrawRect(0, 0, w, h)
 end)
