@@ -7,7 +7,7 @@ GPhonePreRenderBackground (w,h)          -- Called before rendering the backgrou
 GPhonePostRenderBackground (w,h)         -- Called after rendering the background
 
 GPhonePreRenderScreen (w,h)              -- Called before rendering anything on the screen
-GPhonePostRenderScreen (w,h)             -- Called after rendering the entire screen
+GPhonePostRenderScreen (w,h)             -- Called after rendering the entire screen except the cursor
 ```
 All hooks can be utilized via the default hook.Add command, like so
 ```lua
