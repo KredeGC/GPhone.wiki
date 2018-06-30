@@ -1,4 +1,5 @@
 ### [Home](https://github.com/KredeGC/GPhone/wiki)
+### [The Basics](https://github.com/KredeGC/GPhone/wiki/The-Basics)
 ### [APP Structure](https://github.com/KredeGC/GPhone/wiki/APP-Structure)
 ### [GPnl Library](https://github.com/KredeGC/GPhone/wiki/GPnl-Library)
 ### [Panel Structure](https://github.com/KredeGC/GPhone/wiki/Panel-structure)
