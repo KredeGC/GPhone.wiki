@@ -28,3 +28,4 @@ APP.Run      = function(frame, w, h, ratio)
 end
 GPhone.AddApp( "testapp", APP ) -- We manually add it here
 ```
+An important thing to remember is that apps are not automatically updated if the code has changed. You'll have to do that manually using the `gphone_reloadapps` command.
