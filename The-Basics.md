@@ -1,4 +1,4 @@
-To start creating apps for the addon, you need a directory to place your code in. You have a couple of options.
+To start creating apps for the phone, you need a file to place your code in. You have a couple of options.
 
 * You can place code in `lua/gpapps/` to have the apploader load and distribute them automatically
 * You can place code in any clientside lua directory and use `GPhone.AddApp(name, table)` to add it manually
