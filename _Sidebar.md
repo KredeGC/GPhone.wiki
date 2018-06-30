@@ -5,3 +5,4 @@
 ### [Default panel-types](https://github.com/KredeGC/GPhone/wiki/Default-panel-types)
 ### [GPhone Library](https://github.com/KredeGC/GPhone/wiki/GPhone-Library)
 ### [Example App](https://github.com/KredeGC/GPhone/wiki/Example-App)
+### [Hooks](https://github.com/KredeGC/GPhone/wiki/Hooks)
