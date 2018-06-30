@@ -30,6 +30,11 @@ end
 function APP.Stop( frame ) -- Called when the App is closed
     print("closed")
 end
+
+hook.Add("GPhonePreRenderTopbar", "TopbarBackgroundTest", function(w, h) -- Draw a green background behind the Topbar
+    surface.SetDrawColor(0, 255, 0, 255)
+    surface.DrawRect(0, 0, w, h)
+end)
 ```
 
 This App obviously doesn't do that much, but you could practially do anything GLua allows if you are willing to put in the work.
