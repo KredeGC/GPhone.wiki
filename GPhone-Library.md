@@ -16,28 +16,28 @@ GPhone.GetData( key, def )                         -- Retrieve the data with the
 
 x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
 
-GPhone.RunApp( name )                              -- Run the app with the name
-GPhone.StopApp( name )                             -- Stop the app with the name
+GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
+GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
 
-GPhone.FocusApp( name )                            -- Focus a specific app
-GPhone.FocusHome()                                 -- Focus the home screen
+GPhone.FocusApp( name )                            -- Focus a specific app. Returns true on success, otherwise returns false
+GPhone.FocusHome()                                 -- Focus the home screen. Returns nil
 
-GPhone.InstallApp( name )                          -- Install an app
-GPhone.UninstallApp( name )                        -- Uninstall an app
+GPhone.InstallApp( name )                          -- Install an app. Returns true on success, otherwise returns false
+GPhone.UninstallApp( name )                        -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
 
 GPhone.InputText( enter, change, cancel, text )    -- Start a text-input with enter, change and cancel functions
 GPhone.CloseInput()                                -- Close the text-input (doesn't call the cancel function)
-string = GPhone.GetInputText()                     -- Get the text from the text-input
+string = GPhone.GetInputText()                     -- Get the text from the text-input in real-time
 GPhone.SetCaretPos( pos )                          -- Sets the position of the caret
 pos = GPhone.GetCaretPos()                         -- Returns the position of the caret
 
 GPhone.StartMusic( url )                           -- Start playing music from the URL/path provided
-GPhone.StopMusic()                                 -- Stop any playing music
+GPhone.StopMusic()                                 -- Stop any music currently playing
 GPhone.ToggleMusic( play )                         -- Pause or play music
 GPhone.ChangeVolume( vol )                         -- Change the music volume (0-1)
 table = GPhone.GetMusic()                          -- Returns a table containing data for the music
 
-GPhone.EnableSelfie( bool )                        -- Enable selfie-mode. Thirdperson arm stretches forward
+GPhone.EnableSelfie( bool )                        -- Enable selfie-mode. Thirdperson arm stretches forward in a 'pistol' stance
 bool = GPhone.SelfieEnabled()                      -- Whether selfie-mode is enabled or not.
 
 GPhone.Vibrate()                                   -- Makes the phone vibrate for a short time (WIP)
@@ -47,7 +47,7 @@ GPhone.DownloadApp( url )                          -- Downloads an app from the 
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 ```
-These function are for features that can cause errors for the client. Both functions also open the bugreporter if the client has `gphone_report` enabled.
+These functions are for dynamic features that can cause errors for the client. Both functions also open the bugreporter if the client has `gphone_report` enabled.
 ```lua
 GPhone.Debug( message, spam, error )               -- Prints an error to console and log.
 GPhone.DebugFunction( func, ... )                  -- Calls `func`. Prints any errors to the log without causing graphical glitches. Can take any amount of arguments
