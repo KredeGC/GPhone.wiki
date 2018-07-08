@@ -17,7 +17,7 @@ end
 
 On the other hand if you're looking to add a single app it might be easier to use the `GPhone.AddApp` function.
 This can be done from any clientside lua file.
-The above app-file could thus be written as follows, if it was placed in a clientside lua file.
+The above app-file could thus be written as follows, if it was placed in a clientside environment.
 ```lua
 local APP    = {} -- Note that the APP-table needs to be defined beforehand
 APP.Name     = "TestApp"
