@@ -14,9 +14,9 @@ Listed below are a few useful functions you can easily use inside or outside you
 GPhone.SetData( key, value )                       -- Save data with the specific key
 var = GPhone.GetData( key, def )                   -- Retrieve the data with the specific key or 'def' if nothing was found
 
-GPhone.HookSharedData( name, func )                -- Create a hook that is called every time you retrieve data with the specific name
-GPhone.SendSharedData( ply, name, table )          -- Send a table of data to a specific player
-table = GPhone.GetSharedData( name, def )          -- Retrieve shared data of the specific name
+GPhone.HookSharedData( key, func )                 -- Create a hook that is called every time you retrieve data with the specific key
+GPhone.SendSharedData( ply, key, table )           -- Send a table of data to a specific player with a unique key
+table = GPhone.GetSharedData( key, def )           -- Retrieve shared data of the specific key or 'def' if nothing was found
 
 x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
 
