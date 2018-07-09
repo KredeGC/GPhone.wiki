@@ -1,13 +1,13 @@
 The APP structure is a table containing essential information about a given App.
-Below are some keys that need to be filled, otherwise the apploader will not add it.
+Below is the only variable that need to be filled, otherwise the apploader will not add it.
 
 ```lua
 APP.Name                                 -- The name of the App which will be displayed in the AppStore
-APP.Icon                                 -- The icon. Can point to a local file or an online file
 ```
 
 Below are the non-essential keys, that you are still encouraged to add, but aren't necessary.
 ```lua
+APP.Icon                                 -- The icon. Can point to a local file or an online file
 APP.Author                               -- The name of the author
 APP.Negative                             -- Whether the App should use negative top-bar colors or not
 ```
