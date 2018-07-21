@@ -3,8 +3,8 @@ Listed below are some variables that you should NOT change, but you can return i
 ```lua
 GPhone.Width                                       -- The width of the screen
 GPhone.Height                                      -- The height of the screen
-GPhone.Ratio                                       -- The width divided by height
-GPhone.Resolution                                  -- The screen-height divided by 830
+GPhone.Ratio                                       -- The screen width divided by height
+GPhone.Resolution                                  -- The screen height divided by 830
 
 GPhone.CursorPos                                   -- Returns the "real" x and y coordinates. Use GPhone.GetCursorPos() instead to support all resolutions.
 GPhone.CursorEnabled                               -- Whether the cursor is enabled
