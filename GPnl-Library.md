@@ -10,6 +10,6 @@ You can also get a table of all panel-types using `GPnl.GetTypes()`. The key ide
 
 `GPnl.DoAnimation(panel, time, anim, post)` will perform an animation on the given panel.
 The animation can be a string pointing to a predefined animation or a function.
-`panel` is the panel to animate, `time` is the number of seconds the animation takes, `anim` is the animation and `post` is a callback function for when the animation has ended, with `panel` as the only argument.
+`panel` is the panel to animate, `time` is the number of seconds the animation takes, `anim` is the animation and `post` is a callback function for when the animation has ended with `panel` as the only argument.
 
 [Continue to Panel structure](https://github.com/KredeGC/GPhone/wiki/Panel-structure)
