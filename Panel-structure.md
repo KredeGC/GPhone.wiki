@@ -1,4 +1,4 @@
-A panel, just like the APP-table, consissts of variables and functions.
+A panel, just like the APP-table, consists of variables and functions.
 This means that you can store your own functions and variables if needed.
 There are a few default functions that a panel has once created, these should not be overriden:
 ```lua
