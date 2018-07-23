@@ -17,8 +17,8 @@ h = Panel:GetHeight()         -- Returns the height of the panel
 Panel:SetSize( w, h )         -- Sets the width and height of the panel
 w,h = Panel:GetSize()         -- Returns the width and height of the panel
 
-Panel:Clear()                 -- Removes all children from the panel
-Panel:Remove()                -- Removes this panel from it's parent
+Panel:Clear()                 -- Removes all children from the panel. Calls `OnRemove` on every child
+Panel:Remove()                -- Removes this panel from it's parent. Calls `OnRemove` on this panel
 
 Panel:SetParent( parent )     -- Sets the panel's parent
 parent = Panel:Getparent()    -- Returns the parent of the panel
