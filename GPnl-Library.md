@@ -2,15 +2,9 @@ The GPnl library contains the fundamental functions for creating panels for an A
 Currently the library consists of 4 functions:
 `GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)`, `GPnl.AddType(name, func)` and `GPnl.GetTypes()`.
 
-`GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the parent panel. A short summary of each panel-type is written here
-* `panel` is the most basic panel with nothing changed. This is the best panel to use if you want to customize it fully.
-* `frame` has a few functions that make it easy to switch windows. `AddTab(name, type)` and `OpenTab(name, time, newanim, oldanim)`.
-* `toggle` has a default Paint function and calls `OnChange()` when clicked.
-* `scroll` is used when creating scrollable objects and has a default `OnScroll()` function.
-* `textentry` is a preset for an editable text-field. Has a few callback functions like `OnEnter(value)`, `OnChange(value)` and `OnCancel()`.
-* `html` has an HTML-panel when initialized, also has a default scroll function. `Init()` needs to be called after setting the size of the panel.
+`GPnl.AddPanel(parent, type)` will create a panel with the specified type inside the `parent` panel and return the newly created panel. If `type` is not specified it will default to "panel".
 
-If you want to add a custom panel-type you can use `GPnl.AddType(name, func)`. `name` is the name of the panel-type. `func` is the function that will be called every time a panel with that type is created and has `panel` as the first and only argument.
+If you want to add a custom panel-type you can use `GPnl.AddType(name, func)`. `name` is the name of the panel-type. `func` is the function that will be called every time a panel with that type is created and has `panel` as the first and only argument. These panel-types can then be used with `GPnl.AddPanel` just like any other panel, though be warned that panel-types override eachother if they have the same name, so make it unique.
 
 You can also get all panel-types using `GPnl.GetTypes()`.
 
