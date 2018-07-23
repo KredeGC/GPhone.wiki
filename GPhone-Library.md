@@ -51,10 +51,7 @@ GPhone.DownloadApp( url )                          -- Downloads an app from the 
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 ```
-These functions are for dynamic features that can cause errors for the client. Both functions also open the bugreporter if the client has `gphone_report` enabled.
-```lua
-GPhone.Debug( message, spam, error )               -- Prints an error to console and log.
-GPhone.DebugFunction( func, ... )                  -- Calls `func`. Prints any errors to the log without causing graphical glitches. Can take any amount of arguments
-```
+
+The rest of the functions in the library, while useful in some cases, should not be accessed unless absolutely needed. They are mainly used for the core parts of the phone and are undocumented for a reason.
 
 [Continue to Hooks](https://github.com/KredeGC/GPhone/wiki/Hooks)
