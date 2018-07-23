@@ -65,4 +65,10 @@ Panel:Init( url )                              -- Needs to be called after setti
 dhtml = Panel:GetHTML()                        -- Returns the DHTML panel of this panel
 ```
 
+## `video`
+The video panel creates a web-based video player with audio changing with volume setting.
+```lua
+Panel:Open( path )                             -- Needs to be called after setting the size of the panel. Only ".mp4" and ".webm" extensions are supported
+```
+
 [Continue to GPhone Library](https://github.com/KredeGC/GPhone/wiki/GPhone-Library)
