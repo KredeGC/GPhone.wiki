@@ -7,7 +7,7 @@ APP.Name                                 -- The name of the App which will be di
 
 Below are the non-essential keys, that you are still encouraged to add, but aren't necessary.
 ```lua
-APP.Icon                                 -- The icon. Can point to a local file or an online file
+APP.Icon                                 -- The icon. Can point to a local file or an online file. If the icon appears as a 'generating' icon then the path might be wrong
 APP.Author                               -- The name of the author
 APP.Negative                             -- Whether the App should use negative top-bar colors or not
 ```
