@@ -1,8 +1,8 @@
 The GPhone library is primarily used to make it easier for developers when creating Apps and dependencies.
 Listed below are some variables that you should NOT change, but you can return if you want to.
 ```lua
-GPhone.Width                                       -- The width of the screen
-GPhone.Height                                      -- The height of the screen
+GPhone.Width                                       -- The width of the phone screen
+GPhone.Height                                      -- The height of the phone screen
 GPhone.Ratio                                       -- The screen width divided by height
 GPhone.Resolution                                  -- The screen height divided by 830
 
