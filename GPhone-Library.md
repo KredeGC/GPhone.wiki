@@ -23,7 +23,7 @@ x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordi
 GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
 GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
 
-GPhone.FocusApp( name )                            -- Focus a specific app. Returns true on success, otherwise returns false
+GPhone.FocusApp( name )                            -- Focus a specific app. Returns the root-panel on success, otherwise returns false
 GPhone.FocusHome()                                 -- Focus the home screen. Returns nil
 
 GPhone.InstallApp( name )                          -- Install an app. Returns true on success, otherwise returns false
