@@ -47,7 +47,7 @@ bool = GPhone.SelfieEnabled()                      -- Whether selfie-mode is ena
 GPhone.Vibrate()                                   -- Makes the phone vibrate for a short time (WIP)
 mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
-GPhone.DownloadApp( url )                          -- Downloads an app from the provided URL
+GPhone.DownloadApp( url, post )                    -- Downloads an app from the provided URL. The 2nd argument can be a function which will be called after the app is installed
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 ```
