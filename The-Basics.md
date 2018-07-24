@@ -39,7 +39,7 @@ When encountering errors in your code the bugreporter may appear on screen. Do *
 ### Appwriting step-by-step:
 1. Make sure the error log is empty, as you are starting fresh, old logs will just get in the way
 2. Change something in the code, like adding a new panel or intended feature
-3. Close the App from the appscreen (If it's not an app just skip this step)
+3. Close the App from the Appscreen (If it's not an app just skip this step)
 4. Use `gphone_reloadapps` or the corresponding button in the Admin Settings
 5. Run the App or code again
 6. If an error occurs close the bugreporter and check through your code and attempt to fix the error
