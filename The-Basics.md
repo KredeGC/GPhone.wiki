@@ -5,7 +5,7 @@ To start creating apps for the phone, you need a file to place your code in. You
 * You can place code in `data/gphone/apps/` as .txt files, though this only works if `gphone_csapp` is enabled and they will only be available to you
 
 ### Native or clientside Apps
-If you choose to place code in `lua/gpapps/` or `data/gphone/apps/`, the APP-table will be made automatically and the apploader will load it accordingly. This makes it easier if your addon adds a lot of apps and you need them to be organized.
+If you choose to place code in `lua/gpapps/` or `data/gphone/apps/`, the APP-table will be made automatically and the apploader will load it accordingly. This makes it easier if your addon adds a lot of Apps and you need them to be organized.
 This is how an app-file could look if it was placed in one of the above directories.
 ```lua
 APP.Name     = "TestApp"
@@ -32,7 +32,7 @@ GPhone.AddApp( "testapp", APP ) -- We manually add it here
 ```
 
 ### Important notes
-An important thing to remember is that apps are not automatically updated if the code has changed. You'll have to do that manually using the `gphone_reloadapps` command or pressing the 'Reload Apps' button in the sandbox Admin Settings.
+An important thing to remember is that Apps loaded via the apploader are not automatically updated if the code has changed. You'll have to do that manually using the `gphone_reloadapps` command or pressing the 'Reload Apps' button in the sandbox Admin Settings. Likewise, Apps are not closed when refreshing the code, you'll have to do that manually in the Appscreen.
 
 When encountering errors in your code the bugreporter may appear on screen. Do **NOT** send a bugreport with your error unless it's something that's clearly wrong with the addon itself and not your doing. After attempting to fix the error you should always use `gphone_log_wipe` and run your code again. If the log encounters the same error multiple times it will NOT write it in the log, and thus won't appear as a new error, even though your code still doesn't work as intended.
 
