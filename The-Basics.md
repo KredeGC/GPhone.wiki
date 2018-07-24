@@ -28,6 +28,8 @@ APP.Run      = function(frame, w, h, ratio)
 end
 GPhone.AddApp( "testapp", APP ) -- We manually add it here
 ```
-An important thing to remember is that apps are not automatically updated if the code has changed. You'll have to do that manually using the `gphone_reloadapps` command or pressing the 'Reload Apps' button in the sandbox admin settings.
+An important thing to remember is that apps are not automatically updated if the code has changed. You'll have to do that manually using the `gphone_reloadapps` command or pressing the 'Reload Apps' button in the sandbox Admin Settings.
+
+When encountering errors in your code the bugreporter may appear on screen. Do **NOT** send a bugreport with your error unless it's something that's clearly wrong with the addon itself and not your doing. After attempting to fix the error you should always use `gphone_log_wipe` and run your code again. If the log still has the old error and encounters it again, it will NOT write it in the log, and thus won't show any errors, even though your code still doesn't work as intended.
 
 [Continue to APP Structure](https://github.com/KredeGC/GPhone/wiki/APP-Structure)
