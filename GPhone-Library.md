@@ -58,7 +58,6 @@ GPhone.FocusApp( name )                            -- Focus a specific app. Retu
 GPhone.FocusHome()                                 -- Focus the home screen.
 GPhone.InstallApp( name )                          -- Install an app. Returns true on success, otherwise returns false
 GPhone.UninstallApp( name )                        -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
-
 name = GPhone.DownloadApp( url )                   -- Downloads an app from the provided URL and returns it's name
 ```
 ### Miscellaneous functions
