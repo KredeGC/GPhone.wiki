@@ -26,13 +26,13 @@ child = Panel:GetChildren()   -- Returns all the children of the panel
 ```
 Likewise there are also a few callback functions that you are encouraged to override:
 ```lua
-Panel:Paint( x, y, w, h )     -- Function to draw on the panel (x and y are not needed unless you change the viewport)
+Panel:Paint( x, y, w, h )     -- Function to draw on the panel (x and y are the 'real' coordinates of the panel)
 Panel:OnClick( bool )         -- Called when the user clicks or long-clicks on this panel. 'bool' is true if the click was a long-click
-Panel:OnScroll( num )         -- Called when the user scrolls with his mouse. The number is -1 for up and 1 for down
+Panel:OnScroll( num )         -- Called when the user scrolls with his mouse. `num` is -1 for up and 1 for down
 Panel:OnRemove()              -- Called before this panel is removed (no panels are removed at this point)
 
-Panel:Hover()                 -- Called when the cursor moves over this panel (doesn't work for the moment)
-Panel:StopHover()             -- Called when the cursor moves out of this panel (doesn't work for the moment)
+Panel:Hover()                 -- Called when the cursor moves over this panel (doesn't work at the moment)
+Panel:StopHover()             -- Called when the cursor moves out of this panel (doesn't work at the moment)
 ```
 
 [Continue to Panel types](https://github.com/KredeGC/GPhone/wiki/Default-panel-types)
