@@ -34,7 +34,7 @@ GPhone.SendSharedData( ply, key, table )           -- Send a table of data to a 
 table = GPhone.GetSharedData( key, def )           -- Retrieve shared data of the specific key or 'def' if nothing was found
 ```
 ### Music functions
-These functions are useful for playing music with the phone. Music is limited to 1 track.
+These functions are useful for playing music with the phone. Using `StartMusic` multiple times will stop the previous song before playing the new one, even if the songs are the same.
 ```lua
 GPhone.StartMusic( url )                           -- Start playing music from the URL/path provided
 GPhone.StopMusic()                                 -- Stop any music currently playing
