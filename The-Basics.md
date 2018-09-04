@@ -21,7 +21,7 @@ On the other hand if you're looking to add a single app it might be easier to us
 This can be done from any clientside lua file and will refresh automatically, unlike the other methods.
 The above app-file could thus be written as follows, if it was placed in a clientside environment.
 ```lua
-local APP    = {} -- Note that the APP-table needs to be defined beforehand
+local APP    = {} -- Note that the APP-table needs to be defined manually
 APP.Name     = "TestApp"
 APP.Negative = true
 APP.Icon     = "vgui/icons/testicon.png"
