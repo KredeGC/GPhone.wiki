@@ -50,7 +50,8 @@ string = GPhone.GetInputText()                     -- Get the text from the text
 GPhone.SetCaretPos( pos )                          -- Sets the position of the caret
 pos = GPhone.GetCaretPos()                         -- Returns the position of the caret
 ```
-### App-related functions
+### Cross-App functions
+These functions are can be used for cross-app functionality, like opening a song in a music-app from a filebrowser-app.
 ```lua
 GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
 GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
@@ -61,7 +62,7 @@ GPhone.UninstallApp( name )                        -- Uninstall an app. Removes 
 name = GPhone.DownloadApp( url )                   -- Downloads an app from the provided URL and returns it's name
 ```
 ### Miscellaneous functions
-Most of these functions pretty self-explanatory and have nothing specific in common.
+Most of these functions are pretty self-explanatory and have nothing specific in common.
 ```lua
 x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
 
