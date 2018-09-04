@@ -51,7 +51,7 @@ GPhone.SetCaretPos( pos )                          -- Sets the position of the c
 pos = GPhone.GetCaretPos()                         -- Returns the position of the caret
 ```
 ### Cross-App functions
-These functions are can be used for cross-app functionality, like opening a song in a music-app from a filebrowser-app.
+These functions can be used for cross-app functionality, like opening a song in a music-app from a different App.
 ```lua
 GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
 GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
