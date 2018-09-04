@@ -11,6 +11,10 @@ GPhone.CursorEnabled                               -- Whether the cursor is enab
 ```
 Listed below are a few useful functions you can easily use inside or outside your App.
 ```lua
+GPhone.SetAppData( key, value, app )               -- Save data with the key tied to the app (Or the current app if left empty)
+var = GPhone.GetAppData( key, def, app )           -- Retrieve data with the key tied to the app (Or the current app if left empty)
+
+
 GPhone.SetData( key, value )                       -- Save data with the specific key
 var = GPhone.GetData( key, def )                   -- Retrieve the data with the specific key or 'def' if nothing was found
 
