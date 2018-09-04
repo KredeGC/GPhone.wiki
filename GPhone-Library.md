@@ -41,35 +41,38 @@ GPhone.StopMusic()                                 -- Stop any music currently p
 GPhone.ToggleMusic( play )                         -- Pause or play music
 table = GPhone.GetMusic()                          -- Returns a table containing data for the music
 ```
-
-### Miscellaneous functions
-Most of these functions pretty self-explanatory and have nothing specific in common.
+### Input functions
+The functions below are mainly used for text-input. Most of them are self-explanatory.
 ```lua
-x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
-
-GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
-GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
-
-GPhone.FocusApp( name )                            -- Focus a specific app. Returns the root-panel on success, otherwise returns false
-GPhone.FocusHome()                                 -- Focus the home screen. Returns nil
-
-GPhone.InstallApp( name )                          -- Install an app. Returns true on success, otherwise returns false
-GPhone.UninstallApp( name )                        -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
-
 GPhone.InputText( enter, change, cancel, text )    -- Start a text-input with enter, change and cancel functions
 GPhone.CloseInput()                                -- Close the text-input (doesn't call the cancel function)
 string = GPhone.GetInputText()                     -- Get the text from the text-input in real-time
 GPhone.SetCaretPos( pos )                          -- Sets the position of the caret
 pos = GPhone.GetCaretPos()                         -- Returns the position of the caret
+```
+### App-related functions
+```lua
+GPhone.RunApp( name )                              -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
+GPhone.StopApp( name )                             -- Stop the app with the name. Returns true on success, otherwise returns false
+GPhone.FocusApp( name )                            -- Focus a specific app. Returns the root-panel on success, otherwise returns false
+GPhone.FocusHome()                                 -- Focus the home screen.
+GPhone.InstallApp( name )                          -- Install an app. Returns true on success, otherwise returns false
+GPhone.UninstallApp( name )                        -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
+
+name = GPhone.DownloadApp( url )                   -- Downloads an app from the provided URL and returns it's name
+```
+### Miscellaneous functions
+Most of these functions pretty self-explanatory and have nothing specific in common.
+```lua
+x,y = GPhone.GetCursorPos()                        -- Returns the x and y coordinates of the cursor.
 
 GPhone.EnableSelfie( bool )                        -- Enable selfie-mode. Thirdperson arm stretches forward in a 'pistol' stance
-bool = GPhone.SelfieEnabled()                      -- Whether selfie-mode is enabled or not.
+bool = GPhone.SelfieEnabled()                      -- Whether selfie-mode is enabled or not
 
 GPhone.ChangeVolume( vol )                         -- Change the phone volume (0-1)
 GPhone.Vibrate()                                   -- Makes the phone vibrate for a short time (WIP)
 mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
-GPhone.DownloadApp( url, post )                    -- Downloads an app from the provided URL. The 2nd argument can be a function which will be called after the app is installed
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 ```
