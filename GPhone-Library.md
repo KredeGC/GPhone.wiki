@@ -14,10 +14,10 @@ Listed below are a few useful functions you can easily use inside or outside you
 GPhone.SetAllAppData( table, app )                 -- Save data for a specific app (Leave empty for current app)
 table = GPhone.GetAllAppData( app )                -- Retrieve all data from an app (Leave empty for current app)
 
+GPhone.ClearAllAppData( app )                      -- Clear all data from a specific app (Leave empty for current app)
+
 GPhone.SetAppData( key, value, app )               -- Save data with the key tied to the app (Leave empty for current app)
 var = GPhone.GetAppData( key, def, app )           -- Retrieve data with the key tied to the app (Leave empty for current app)
-
-GPhone.ClearAllAppData( app )                      -- Clear all data from a specific app (Leave empty for current app)
 
 GPhone.SetData( key, value )                       -- Save data with the specific key
 var = GPhone.GetData( key, def )                   -- Retrieve the data with the specific key or 'def' if nothing was found
