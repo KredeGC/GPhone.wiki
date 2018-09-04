@@ -10,7 +10,7 @@ GPhone.CursorPos                                   -- Returns the "real" x and y
 GPhone.CursorEnabled                               -- Whether the cursor is enabled
 ```
 ### App Data functions
-The functions below are most often used when setting/getting options/data from a specific app. `app` should generally be left as `nil` unless you are calling it from outside the app-specific functions (Like a timer or a Hook) in which case it would be the name of the App as a string
+The functions below are most often used when setting/getting data from a specific app. `app` should normally be left as `nil` unless you are calling it from outside the app-specific functions (Like a timer or a Hook) in which case it would be the name of the App as a string
 ```lua
 GPhone.SetAllAppData( table, app )                 -- Save data for a specific app (Leave empty for current app)
 table = GPhone.GetAllAppData( app )                -- Retrieve all data from an app (Leave empty for current app)
