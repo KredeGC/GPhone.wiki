@@ -1,5 +1,5 @@
 The APP structure is a table containing essential information about a given App.
-Below is the only variable that need to be filled, otherwise the apploader will not add it.
+Below is the only variable that needs to be defined, otherwise the apploader will not add it.
 
 ```lua
 APP.Name                                 -- The name of the App which will be displayed in the AppStore
@@ -17,7 +17,7 @@ An app wouldn't really be worth it without some functions to be called, right?
 Down below are some functions you can override in your app to make it do something.
 ```lua
 function APP.Run( frame, w, h, ratio )   -- Called when the App is first opened (root-panel, width, height, dp-ratio)
-function APP.Think( frame, w, h, ratio ) -- Called every tick while the app is focused (No prediction)
+function APP.Think( frame, w, h, ratio ) -- Called every tick while the app is focused (Prediction is disabled)
 function APP.Focus( frame )              -- Called when the app gets focused
 function APP.UnFocus( frame )            -- Called when the app gets unfocused
 function APP.Stop( frame )               -- Called when the App is closed entirely
