@@ -10,7 +10,7 @@ This is how an app-file could look if it was placed in one of the above director
 ```lua
 APP.Name     = "TestApp"
 APP.Negative = true
-APP.Icon     = "vgui/icons/testicon"
+APP.Icon     = "vgui/icons/testicon.png"
 APP.Run      = function(frame, w, h, ratio)
     print("it works")
 end
@@ -24,7 +24,7 @@ The above app-file could thus be written as follows, if it was placed in a clien
 local APP    = {} -- Note that the APP-table needs to be defined beforehand
 APP.Name     = "TestApp"
 APP.Negative = true
-APP.Icon     = "vgui/icons/testicon"
+APP.Icon     = "vgui/icons/testicon.png"
 APP.Run      = function(frame, w, h, ratio)
     print("it works")
 end
