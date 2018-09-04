@@ -1,4 +1,4 @@
-The GPnl library contains the fundamental functions for creating panels for an App.
+The GPnl library contains the fundamental functions for creating interactable objects in an App.
 Currently the library consists of 4 functions:
 `GPnl.AddPanel(parent, type)`, `GPnl.DoAnimation(frame, time, anim, stop)`, `GPnl.AddType(name, func)` and `GPnl.GetTypes()`.
 
