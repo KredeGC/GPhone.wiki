@@ -9,11 +9,12 @@ GPhone.Resolution                                  -- The screen height divided 
 GPhone.CursorPos                                   -- Returns the "real" x and y coordinates. Use GPhone.GetCursorPos() instead to support all resolutions.
 GPhone.CursorEnabled                               -- Whether the cursor is enabled
 ```
-Listed below are a few useful functions you can easily use inside or outside your App.
+## Data specific functions
 ```lua
 GPhone.SetAllAppData( table, app )                 -- Save data for a specific app (Leave empty for current app)
 table = GPhone.GetAllAppData( app )                -- Retrieve all data from an app (Leave empty for current app)
-
+```
+```lua
 GPhone.ClearAllAppData( app )                      -- Clear all data from a specific app (Leave empty for current app)
 
 GPhone.SetAppData( key, value, app )               -- Save data with the key tied to the app (Leave empty for current app)
