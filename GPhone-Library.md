@@ -73,6 +73,9 @@ GPhone.ChangeVolume( vol )                         -- Change the phone volume (0
 GPhone.Vibrate()                                   -- Makes the phone vibrate for a short time (WIP)
 mat = GPhone.RenderCamera( fov, front, pre, post ) -- Renders a view from the camera (front or back), returns the material of the rendertarget
 
+x,y = GPhone.RootToLocal( frame, x, y )            -- Return x and y coordinates relative to a panel
+x,y = GPhone.LocalToRoot( frame, x, y )            -- Return x and y coordinates relative to the root-panel
+
 GPhone.DownloadImage( url, size, css )             -- Downloads an image from the provided URL with given size and stylesheet
 GPhone.GetImage( url )                             -- Gets the downloaded image or a default texture if not found
 ```
