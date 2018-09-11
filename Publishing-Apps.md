@@ -1,5 +1,9 @@
 The GPhone features the ability to publish Apps for other people to use (At least for now, we'll see how it goes).
-To publish an App you need to visit the [GPhone website](http://gphone.icu), click "App Uploader" and login via Steam. Once logged in you can paste your APP-table into the appropriate text-field and click "Upload". Your App should now be available in the in-game AppStore and should be visible to everyone.
+To publish an App you need to visit the [GPhone website](http://gphone.icu).
+![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/home.png)
+Once on the page click "App Uploader" and login using Steam.
+![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
+Once logged in you can paste your APP-table into the appropriate text-field and click "Upload". Your App should now be available in the in-game AppStore and should be visible to everyone.
 
 ### Structure
 The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error.
