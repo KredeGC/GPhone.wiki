@@ -8,6 +8,8 @@ GPhonePostRenderBackground (w,h)         -- Called after rendering the backgroun
 
 GPhonePreRenderScreen (w,h)              -- Called before rendering anything on the screen
 GPhonePostRenderScreen (w,h)             -- Called after rendering the entire screen except the cursor
+
+GPhoneDataReceived (ply,name,data)       -- Called before receiving shared data from any source and with any key
 ```
 All hooks can be utilized via the default hook.Add command, like so
 ```lua
