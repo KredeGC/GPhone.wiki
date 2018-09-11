@@ -7,3 +7,4 @@
 ### [GPhone Library](https://github.com/KredeGC/GPhone/wiki/GPhone-Library)
 ### [Hooks](https://github.com/KredeGC/GPhone/wiki/Hooks)
 ### [Example App](https://github.com/KredeGC/GPhone/wiki/Example-App)
+### [Publishing Apps](https://github.com/KredeGC/GPhone/wiki/Publishing-Apps)
