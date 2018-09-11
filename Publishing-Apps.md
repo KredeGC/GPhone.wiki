@@ -6,9 +6,9 @@ Once on the page click "App Uploader" and login using Steam.
 Once logged in you can paste your APP-table into the appropriate text-field and click "Upload".
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
 
-Your App should now be available in the in-game AppStore and should be visible to everyone.
+Your App should now be available in the in-game AppStore and should be visible to everyone. If not, continue to the section below for debugging.
 
-### Structure
+### Errors and structure
 The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error.
 
 **This** will work:
