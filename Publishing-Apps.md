@@ -13,10 +13,10 @@ APP.Icon = "http://example.com/icon.png"
 
 **This** will **NOT** work:
 ```lua
-local appdeviation = APP // Creating a local version of the APP-table and populating it is a deviation
-appdeviation.Name = "My".."TestApp" // Concatting will also result in a failure
-appdeviation.Author = "TesterChester" // This will not result in an error but will instead be ignored during publishing
-APP.Icon = "http://example.com/icon.png" // This line is the only correct one
+local appdeviation = APP -- Creating a local version of the APP-table and populating it is a deviation
+appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
+appdeviation.Author = "TesterChester" -- This will not result in an error but will instead be ignored during publishing
+APP.Icon = "http://example.com/icon.png" -- This line is the only correct one
 ```
 
 ### Rating
