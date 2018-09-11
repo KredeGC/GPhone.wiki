@@ -2,7 +2,7 @@ The GPhone features the ability to publish Apps for other people to use (At leas
 To publish an App you need to visit the [GPhone website](http://gphone.icu).
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/home.png)
 
-Once on the page click "App Uploader" and login using Steam.
+Once on the page click "App Uploader" in the bottom-right corner and login using Steam.
 Once logged in you can paste your APP-table into the appropriate text-field and click "Upload".
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
 
