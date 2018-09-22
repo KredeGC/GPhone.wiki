@@ -29,7 +29,7 @@ APP.Icon = "http://example.com/icon.png" -- This line is the only correct one, b
 ```
 
 ### Naming
-If the name of the App contains special characters (except '\_') they will be stripped (except space which will be replaced with '\_'). This means that overriding a previous App can easily happen if you're not careful with your naming.
+If the name of the App contains special characters they will be stripped (except space which will be replaced with `\_`). This means that overriding a previous App can easily happen if you're not careful with your naming.
 ```lua
 APP.Name = "UniqueApp" -- Will become "uniqueapp"
 APP.Name = "Unique-App"  -- Will become "uniqueapp" and thus override the existing App
