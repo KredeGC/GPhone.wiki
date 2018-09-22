@@ -7,7 +7,8 @@ Once logged in you can paste your APP-table into the appropriate text-field and 
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
 
 All of this can also be done via the in-game 'AppBuilder' which you can download. The AppBuilder will ask you to log in and then proceed to publish the App.
-Your App should now be available in the in-game AppStore and should be visible to everyone. If not, continue to the section below for debugging.
+
+After this your App should be available in the in-game AppStore after a quick refresh. If not, continue to the section below for debugging.
 
 ### Errors and structure
 The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error.
@@ -24,11 +25,22 @@ APP.Icon = "http://example.com/icon.png"
 local appdeviation = APP -- Creating a local version of the APP-table and populating it is a deviation
 appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
 appdeviation.Author = "TesterChester" -- This will not result in an error but will instead be ignored during publishing
-APP.Icon = "http://example.com/icon.png" -- This line is the only correct one
+APP.Icon = "http://example.com/icon.png" -- This line is the only correct one, but since there were other errors during the submission the procedure still fails
 ```
+
+### Naming
+If the name of the App contains special characters (except '_') they will be stripped (except space which will be replaced with '_'). This means that overriding a previous App can easily happen if you're not careful with your naming.
+```lua
+APP.Name = "UniqueApp" -- Will become "uniqueapp"
+APP.Name = "Unique-App"  -- Will become "uniqueapp" and thus override the existing App
+APP.Name = "Unique App"  -- Will become "unique_app" and thus won't override the existing App
+```
+
+### Updating
+Updating an App is the same as uploading it. All you have to do is make sure the name of the App is persistent, otherwise it will upload it as a new App with a different name.
 
 ### Rating
 Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App.
 
 ### Deletion
-In the current version of the AppStore, you can't delete any published Apps.
+In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I deem harmful or annoying to the users.
