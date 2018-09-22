@@ -38,3 +38,5 @@ end)
 ```
 
 This App obviously doesn't do that much, but you could practially do anything GLua allows if you are willing to put in the work.
+
+The default Apps can be found [https://github.com/KredeGC/GPhone/tree/master/lua/gpapps](here) if you want to read through them and see how they work.
