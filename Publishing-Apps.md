@@ -6,6 +6,7 @@ Once on the page click "App Uploader" in the bottom-right corner and login using
 Once logged in you can paste your APP-table into the appropriate text-field and click "Upload".
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
 
+All of this can also be done via the in-game 'AppBuilder' which you can download. The AppBuilder will ask you to log in and then proceed to publish the App.
 Your App should now be available in the in-game AppStore and should be visible to everyone. If not, continue to the section below for debugging.
 
 ### Errors and structure
@@ -27,4 +28,7 @@ APP.Icon = "http://example.com/icon.png" -- This line is the only correct one
 ```
 
 ### Rating
-Users can freely rate any apps that are published on the in-game AppStore. Currently no way of removing published Apps from the AppStore exist, so you'll have to deal with the criticism for now.
+Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App.
+
+### Deletion
+In the current version of the AppStore, you can't delete any published Apps.
