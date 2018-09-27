@@ -34,13 +34,14 @@ The App uploader is **NOT** able to upload custom files like textures, sounds or
 ### Naming
 If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming. The name also has a character limit of 14.
 ```lua
-APP.Name = "UniqueApp" -- Will become "uniqueapp"
-APP.Name = "Unique-App"  -- Will become "uniqueapp" and thus override the existing App
-APP.Name = "Unique App"  -- Will become "unique_app" and thus won't override the existing App
+APP.Name = "UniqueApp"         -- Will become "uniqueapp"
+APP.Name = "Unique-App"        -- Will become "uniqueapp" and thus override the existing App
+APP.Name = "Unique App"        -- Will become "unique_app" and thus won't override the existing App
+APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being exceeded
 ```
 
 ### Updating
-Updating an App is the same as uploading it. All you have to do is make sure the name of the App is persistent, otherwise it will upload it as a new App with a different name.
+Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent, otherwise it will upload it as a new App with a different name.
 
 ### Rating
 Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App.
