@@ -11,7 +11,7 @@ All of this can also be done via the in-game 'AppBuilder' which you can download
 After this your App should be available in the in-game AppStore after a quick refresh. If not, continue to the section below for debugging.
 
 ### Errors and structure
-The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error.
+The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader also has a limit of 10 kilobytes, exceeding this will also prompt an error.
 
 **This** will work:
 ```lua
@@ -28,8 +28,11 @@ appdeviation.Author = "TesterChester" -- This will not result in an error but wi
 APP.Icon = "http://example.com/icon.png" -- This line is the only correct one, but since there were other errors during the submission the procedure still fails
 ```
 
+### Custom files
+The App uploader is **NOT** able to upload custom files like textures, sounds or models. The only files it will upload are the App files themselves
+
 ### Naming
-If the name of the App contains special characters they will be stripped (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming.
+If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming. The name also has a character limit of 14.
 ```lua
 APP.Name = "UniqueApp" -- Will become "uniqueapp"
 APP.Name = "Unique-App"  -- Will become "uniqueapp" and thus override the existing App
