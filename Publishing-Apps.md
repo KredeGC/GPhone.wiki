@@ -24,7 +24,7 @@ APP.Icon = "http://example.com/icon.png"
 ```lua
 local appdeviation = APP -- Creating a local version of the APP-table and populating it is a deviation
 appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
-appdeviation.Author /*Won't work*/ = "TesterChester" -- Comments before the declaration are considered a deviation
+appdeviation.Author --[[Won't work]] = "TesterChester" -- Comments before the declaration are considered a deviation
 APP.Icon = 'http://example.com/icon.png' -- Using single-quotes instead of double quotes won't work
 ```
 
