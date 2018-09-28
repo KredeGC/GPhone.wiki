@@ -15,7 +15,7 @@ The App Uploader automatically reads the APP-table and looks for a few required 
 
 **This** will work:
 ```lua
-APP.Name = "MyTestApp"
+APP.Name = "MyTestApp" -- You can still place comments after the declaration
 APP.Author = "TesterChester"
 APP.Icon = "http://example.com/icon.png"
 ```
@@ -24,12 +24,12 @@ APP.Icon = "http://example.com/icon.png"
 ```lua
 local appdeviation = APP -- Creating a local version of the APP-table and populating it is a deviation
 appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
-appdeviation.Author --[[Won't work]] = "TesterChester" -- Comments before the declaration are considered a deviation
-APP.Icon = 'http://example.com/icon.png' -- Using single-quotes instead of double quotes won't work
+appdeviation.Author --[[Won't work]] = "TesterChester" -- Comments before the declaration fails as well
+appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead of double quotes won't work
 ```
 
 ### Custom files
-The App uploader is **NOT** able to upload custom files like textures, sounds or models. The only files it will upload are the App files themselves
+The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it.
 
 ### Naming
 If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming. The name also has a character limit of 14.
