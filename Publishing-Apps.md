@@ -24,8 +24,8 @@ APP.Icon = "http://example.com/icon.png"
 ```lua
 local appdeviation = APP -- Creating a local version of the APP-table and populating it is a deviation
 appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
-appdeviation.Author = "TesterChester" -- This will not result in an error but will instead be ignored during publishing
-APP.Icon = "http://example.com/icon.png" -- This line is the only correct one, but since there were other errors during the submission the procedure still fails
+appdeviation.Author /*Won't work*/ = "TesterChester" -- Comments before the declaration are considered a deviation
+APP.Icon = 'http://example.com/icon.png' -- Using single-quotes instead of double quotes won't work
 ```
 
 ### Custom files
