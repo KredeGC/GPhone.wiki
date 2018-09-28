@@ -3,7 +3,7 @@ To publish an App you need to visit the [GPhone website](http://gphone.icu).
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/home.png)
 
 Once on the page click "App Uploader" in the bottom-right corner and login using Steam.
-Once logged in you can paste your APP-table into the appropriate text-field and click "Upload".
+Once logged in you can paste your APP-table into the appropriate text-field and click "Upload App".
 ![Uploader](https://raw.githubusercontent.com/KredeGC/GPhone/master/tutorial/publish.png)
 
 All of this can also be done via the in-game 'AppBuilder' which you can download. The AppBuilder will ask you to log in and then proceed to publish the App.
@@ -11,7 +11,7 @@ All of this can also be done via the in-game 'AppBuilder' which you can download
 After this your App should be available in the in-game AppStore after a quick refresh. If not, continue to the section below for debugging.
 
 ### Errors and structure
-The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader also has a limit of 10 kilobytes, exceeding this will also prompt an error.
+The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader also has a limit of 50 kilobytes, exceeding this will also prompt an error.
 
 **This** will work:
 ```lua
