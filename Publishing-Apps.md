@@ -41,10 +41,10 @@ APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being ex
 ```
 
 ### Updating
-Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent, otherwise it will upload it as a new App with a different name.
+Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID.
 
 ### Rating
-Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App.
+Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(.
 
 ### Deletion
-In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I deem harmful or annoying to the users.
+In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary.
