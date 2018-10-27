@@ -29,7 +29,7 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 ```
 
 ### Custom files
-The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it.
+The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and the mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
 
 ### Naming
 If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming. The name also has a character limit of 14.
