@@ -20,7 +20,8 @@ function APP.Run( frame, w, h, ratio )   -- Called when the App is first opened 
 function APP.Think( frame, w, h, ratio ) -- Called every tick while the app is focused (Prediction is disabled)
 function APP.Focus( frame )              -- Called when the app gets focused
 function APP.UnFocus( frame )            -- Called when the app gets unfocused
-function APP.Stop( frame )               -- Called when the App is closed entirely
+function APP.Stop( frame )               -- Called when the app is closed entirely
+function APP.Rotate( old, new )          -- Called when the phone rotates while this app is focused (old root-frame, new root-frame)
 ```
 
 [Continue to GPnl Library](https://github.com/KredeGC/GPhone/wiki/GPnl-Library)
