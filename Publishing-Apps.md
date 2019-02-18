@@ -29,22 +29,22 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 ```
 
 ### Custom files
-The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and the mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
+The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and then mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
 
 ### Naming
-If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding a previous App can easily happen if you're not careful with your naming. The name also has a character limit of 14.
+If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding one of your previous Apps can easily happen if you're not careful with your naming. The name also has a character limit of 14.
 ```lua
 APP.Name = "UniqueApp"         -- Will become "uniqueapp"
-APP.Name = "Unique-App"        -- Will become "uniqueapp" and thus override the existing App
+APP.Name = "Unique-App"        -- Will become "uniqueapp" and thus override the one above
 APP.Name = "Unique App"        -- Will become "unique_app" and thus won't override the existing App
 APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being exceeded
 ```
 
 ### Updating
-Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID.
+Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID under the the other account that uploaded it.
 
 ### Rating
 Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(.
 
 ### Deletion
-In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary.
+In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you want your app deleted just write to me or something.
