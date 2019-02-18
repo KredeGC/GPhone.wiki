@@ -11,12 +11,12 @@ All of this can also be done via the in-game 'AppBuilder' which you can download
 After this your App should be available in the in-game AppStore after a quick refresh. If not, continue to the section below for debugging.
 
 ### Errors and structure
-The App Uploader automatically reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader also has a limit of 50 kilobytes, exceeding this will also prompt an error.
+The App Uploader reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader has a limit of 50 kilobytes, exceeding this will also prompt an error.
 
 **This** will work:
 ```lua
 APP.Name = "MyTestApp" -- You can still place comments after the declaration
-APP.Author = "TesterChester"
+APP.Author = "TesterChester" -- Optional. Will be your Steam alias if not defined
 APP.Icon = "http://example.com/icon.png"
 ```
 
@@ -27,6 +27,13 @@ appdeviation.Name = "My".."TestApp" -- Concatting will also result in a failure
 appdeviation.Author --[[Won't work]] = "TesterChester" -- Comments before the declaration fails as well
 appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead of double quotes won't work
 ```
+
+### List of error messages
+`The APP-table cannot be left empty` - Appears when no code was provided to upload.
+`The APP-table cannot exceed 50 kilbytes` - Appears when the upload-limit has been exceeded.
+`APP.Name cannot be left empty` - Appears when no name was found. (See Errors and structure above)
+`APP.Name cannot be more than 14 characters` - Appears when name exceeds 14 characters length.
+`APP.Icon cannot be left empty` - Appears when icon was not found.
 
 ### Custom files
 The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and then mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
