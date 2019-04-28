@@ -54,12 +54,12 @@ pos = GPhone.GetCaretPos()                                -- Returns the positio
 These functions can be used for cross-app functionality, like opening a song in a music-app from a different App or downloading an App from a custom store.
 ```lua
 frame = GPhone.RunApp( name )               -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
-bool = GPhone.StopApp( name )              -- Stop the app with the name. Returns true on success, otherwise returns false
+bool = GPhone.StopApp( name )               -- Stop the app with the name. Returns true on success, otherwise returns false
 frame = GPhone.FocusApp( name )             -- Focus a specific app. Returns the root-panel on success, otherwise returns false
-GPhone.FocusHome()                  -- Focus the home screen.
-bool = GPhone.InstallApp( name )           -- Install an app. Returns true on success, otherwise returns false
-GPhone.UninstallApp( name )         -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
-name = GPhone.DownloadApp( url )    -- Downloads an app from the provided URL and returns it's name
+GPhone.FocusHome()                          -- Focus the home screen.
+bool = GPhone.InstallApp( name )            -- Install an app. Returns true on success, otherwise returns false
+GPhone.UninstallApp( name )                 -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
+name = GPhone.DownloadApp( url )            -- Downloads an app from the provided URL and returns it's name
 ```
 ### Miscellaneous functions
 Most of these functions are pretty self-explanatory and have nothing specific in common.
