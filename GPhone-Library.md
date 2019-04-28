@@ -12,7 +12,7 @@ GPhone.CursorEnabled    -- Whether the cursor is enabled
 ### App Data functions
 The functions below are most often used when setting/getting data from a specific app. `app` should normally be left as `nil` unless you are calling it from outside the app-specific functions (Like a timer or a Hook) in which case it would be the name of the App as a string
 ```lua
-GPhone.SetAllAppData( table, app )        -- Save data for a specific app (Leave empty for current app)
+GPhone.SetAllAppData( table, app )        -- Save all data for a specific app (Leave empty for current app)
 table = GPhone.GetAllAppData( app )       -- Retrieve all data from an app (Leave empty for current app)
 
 GPhone.ClearAllAppData( app )             -- Clear all data from a specific app (Leave empty for current app)
@@ -53,11 +53,11 @@ pos = GPhone.GetCaretPos()                                -- Returns the positio
 ### Cross-App functions
 These functions can be used for cross-app functionality, like opening a song in a music-app from a different App or downloading an App from a custom store.
 ```lua
-GPhone.RunApp( name )               -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
-GPhone.StopApp( name )              -- Stop the app with the name. Returns true on success, otherwise returns false
-GPhone.FocusApp( name )             -- Focus a specific app. Returns the root-panel on success, otherwise returns false
+frame = GPhone.RunApp( name )               -- Runs or focuses the app with the name. Returns the root-panel on success, otherwise returns false
+bool = GPhone.StopApp( name )              -- Stop the app with the name. Returns true on success, otherwise returns false
+frame = GPhone.FocusApp( name )             -- Focus a specific app. Returns the root-panel on success, otherwise returns false
 GPhone.FocusHome()                  -- Focus the home screen.
-GPhone.InstallApp( name )           -- Install an app. Returns true on success, otherwise returns false
+bool = GPhone.InstallApp( name )           -- Install an app. Returns true on success, otherwise returns false
 GPhone.UninstallApp( name )         -- Uninstall an app. Removes the app-file if it is a clientside app. Returns true on success, otherwise returns false
 name = GPhone.DownloadApp( url )    -- Downloads an app from the provided URL and returns it's name
 ```
