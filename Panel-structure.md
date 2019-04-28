@@ -1,6 +1,6 @@
 A panel, just like the APP-table, consists of variables and functions.
 This means that you can store your own functions and variables if needed.
-There are a few default functions that a panel has once created, these should not be overriden:
+There are a few default functions that a panel has once created, these should not be overridden:
 ```lua
 Panel:SetVisible( bool )      -- Whether the panel should be visible or not (affects child panels)
 bool = Panel:GetVisible()     -- Whether the panel is currently visible or not
