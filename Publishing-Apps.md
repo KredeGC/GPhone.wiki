@@ -10,7 +10,7 @@ All of this can also be done via the in-game 'AppBuilder' which you can download
 
 After this your App should be available in the in-game AppStore after a quick refresh. If not, continue to the section below for debugging.
 
-### Errors and structure
+### Restrictions and requirements
 The App Uploader reads the APP-table and looks for a few required keys. If it doesn't find these keys it will burst out an error and won't publish the App. `APP.Name` and `APP.Icon` are the 2 required fields in the process while `APP.Author` is optional. Any deviation from this will also result in an error. The App uploader has a limit of 50 kilobytes, exceeding this will also prompt an error.
 
 **This** will work:
@@ -48,10 +48,10 @@ APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being ex
 ```
 
 ### Updating
-Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID under the the other account that uploaded it.
+Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID under the account that uploaded it.
 
 ### Rating
-Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(.
+Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(. App developers are in no way able to restrict this, so either take the criticism or don't upload it.
 
 ### Deletion
-In the current version of the AppStore, you can't delete any published Apps. I will however delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you want your app deleted just write to me or something.
+Developers are able to delete any and all of their Apps from the store via the [My Apps](http://gphone.icu/myapps) page, but any Apps already downloaded by users will not be deleted. I will also personally delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you see malicious, spammy og otherwise annoying Apps, report them to me.
