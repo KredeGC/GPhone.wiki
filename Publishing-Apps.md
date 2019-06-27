@@ -30,10 +30,10 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 
 ### List of error messages
 * `The APP-table cannot be left empty` - Appears when no code was provided to upload.
-* `The APP-table cannot exceed 50 kilbytes` - Appears when the upload-limit has been exceeded.
+* `The APP-table cannot exceed 50 kilobytes` - Appears when the upload-limit has been exceeded.
 * `APP.Name cannot be left empty` - Appears when no name was found. (See Errors and structure above)
 * `APP.Name cannot be more than 14 characters` - Appears when name exceeds 14 characters length.
-* `APP.Icon cannot be left empty` - Appears when icon was not found.
+* `APP.Icon cannot be left empty` - Appears when no icon was found.
 
 ### Custom files
 The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and then mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
@@ -60,4 +60,4 @@ Updating an App is the same procedure as uploading it. All you have to do is mak
 Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(. App developers are in no way able to restrict this, so either take the criticism or don't upload it.
 
 ### Deletion
-Developers are able to delete any and all of their Apps from the store via the [My Apps](http://gphone.icu/myapps) page, but any Apps already downloaded by users will not be deleted. I will also personally delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you see malicious, spammy og otherwise annoying Apps, report them to me.
+Developers are able to delete any and all of their Apps from the store via the [My Apps](http://gphone.icu/myapps) page, but any Apps already downloaded by users will not be deleted. I will also personally delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you see malicious, spammy or otherwise annoying Apps, report them to me.
