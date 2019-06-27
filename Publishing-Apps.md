@@ -47,6 +47,12 @@ APP.Name = "Unique App"        -- Will become "unique_app" and thus won't overri
 APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being exceeded
 ```
 
+### Downloading
+Any user downloading the App will have full access to the source-code in order for them to form a better decision on whether to download the App or not. This is due to the nature of the addon allowing App-developers full control of client-side scripts, hence a lot of malicious Apps can appear.
+
+### Spam-upload and multiple copies
+The first person to upload an App will have the right to keep that App open, granted it isn't malicious, phishy or otherwise harmful. Any attempts at spam-uploading the same source-code will be deleted and blocked if necessary.
+
 ### Updating
 Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and you are logged into the same account as the first time you uploaded it, otherwise it will upload it as a new App with a different appname and ID under the account that uploaded it.
 
