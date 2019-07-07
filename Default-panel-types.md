@@ -37,7 +37,7 @@ The scroll panel is useful when an App contains many panels bunked on top of eac
 This panel changes the y-position of its child panels when `OnScroll( num )` is called.
 ```lua
 Panel:SetScrollSpeed( float )                  -- Sets the scrolling speed of the panel
-float = Panel:GetScrollSpeed()                 -- Sets the scrolling speed of the panel
+float = Panel:GetScrollSpeed()                 -- Gets the scrolling speed of the panel
 ```
 
 ## `textentry`
@@ -54,7 +54,7 @@ The textentry also has 3 callback functions.
 ```lua
 Panel:OnEnter( string )                        -- Called when the player presses enter
 Panel:OnChange( string )                       -- Called when the textinput changes
-Panel:OnEnter()                                -- Called when the player cancels the input
+Panel:OnCancel()                                -- Called when the player cancels the input
 ```
 
 ## `html`
