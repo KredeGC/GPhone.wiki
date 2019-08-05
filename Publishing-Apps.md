@@ -49,17 +49,5 @@ APP.Name = "Unique App"        -- Will become "unique_app" and thus won't overri
 APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being exceeded
 ```
 
-### Downloading
-Any user will have full access to the source-code of all Apps in order for them to form a better decision on whether to download the App or not. This is due to the nature of the addon allowing App-developers full control of client-side scripts, hence a lot of malicious Apps can appear.
-
-### Spam-upload and multiple copies
-The first person to upload an App will have the right to keep that App open and public, granted it isn't malicious, phishy or otherwise harmful. Any attempts at spam-uploading the same source-code will be deleted and the users blocked if necessary.
-
 ### Updating
-Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and that you are logged into the same account as the first time you uploaded it. Otherwise it will upload it as a new App with a different appname and ID under the account that uploaded it.
-
-### Rating
-Users can freely rate any apps that are published on the in-game AppStore. The system is IP-based so users won't have to login every time they want to rate an App, which also incidentally restricts multiple people from the same network from voting :(. App developers are in no way able to restrict this, so either take the criticism or don't upload it.
-
-### Deletion
-Developers are able to delete any and all of their Apps from the store via the [My Apps](http://gphone.icu/myapps) page, but any Apps already downloaded by users will not be deleted. I will also personally delete any Apps which I find harmful or annoying to the users and block those creators from uploading again if I deem it necessary. If you see malicious, spammy or otherwise annoying Apps, report them to me.
+Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and that you are logged into the same account as the first time you uploaded it. Otherwise it will upload it as a new App with a different appname and ID under the account that uploaded it. Users will have to download the update manually, but you are free to notify them to update if you want.
