@@ -8,3 +8,4 @@
 ### [Hooks](https://github.com/KredeGC/GPhone/wiki/Hooks)
 ### [Example App](https://github.com/KredeGC/GPhone/wiki/Example-App)
 ### [Publishing Apps](https://github.com/KredeGC/GPhone/wiki/Publishing-Apps)
+### [Publish policy and guidelines](https://github.com/KredeGC/GPhone/wiki/Policy-and-guidelines)
