@@ -31,7 +31,7 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 ### List of error messages
 * `The APP-table cannot be left empty` - Appears when no code was provided to upload.
 * `The APP-table cannot exceed 50 kilobytes` - Appears when the upload-limit has been exceeded.
-* `APP.Name cannot be left empty` - Appears when no name was found. (See Errors and structure above)
+* `APP.Name cannot be left empty` - Appears when no name was found. (See Restrictions and requirements above)
 * `APP.Name cannot be more than 14 characters` - Appears when name exceeds 14 characters length.
 * `APP.Name must contain at least one valid ASCII character` - Appears when the name consists entirely of non-ASCII characters
 * `APP.Icon cannot be left empty` - Appears when no icon was found.
