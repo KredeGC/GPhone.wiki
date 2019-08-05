@@ -33,6 +33,7 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 * `The APP-table cannot exceed 50 kilobytes` - Appears when the upload-limit has been exceeded.
 * `APP.Name cannot be left empty` - Appears when no name was found. (See Errors and structure above)
 * `APP.Name cannot be more than 14 characters` - Appears when name exceeds 14 characters length.
+* `APP.Name must contain at least one valid ASCII character` - Appears when the name consists entirely of non-ASCII characters
 * `APP.Icon cannot be left empty` - Appears when no icon was found.
 * `APP.Icon leads to an invalid address` - Appears when the icon could not be reached at the address.
 
@@ -40,7 +41,7 @@ appdeviation.Icon = 'http://example.com/icon.png' -- Using single-quotes instead
 The App uploader is **NOT** able to upload custom files like textures, sounds or models. It doesn't even upload the actual file, it just uploads the code you paste into it. What you *can* do is make the App itself download the required files in some way, like using [`steamworks.Download`](https://wiki.garrysmod.com/page/steamworks/Download) and then mounting it using [`game.MountGMA`](https://wiki.garrysmod.com/page/game/MountGMA), though I'm not going into detail on that.
 
 ### Naming
-If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding one of your previous Apps can easily happen if you're not careful with your naming. The name also has a character limit of 14.
+If the name of the App contains special characters they will be stripped from the actual appname (except space which will be replaced with `_`). This means that overriding one of your previous Apps can easily happen if you're not careful with your naming, especially if you're using non-ASCII characters. The name also has a character limit of 14.
 ```lua
 APP.Name = "UniqueApp"         -- Will become "uniqueapp"
 APP.Name = "Unique-App"        -- Will become "uniqueapp" and thus override the one above
