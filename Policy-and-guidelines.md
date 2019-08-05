@@ -1,4 +1,4 @@
-### Full sourcecode
+### Full source-code
 Any user will have full access to the source-code of all Apps at any time in order for them to form a better decision on whether to install the App or not. This is to prevent incidents where a user downloads a malicious App that looks legitimate.
 
 ### No auto-update
