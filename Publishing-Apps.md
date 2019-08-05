@@ -51,3 +51,6 @@ APP.Name = "MySuperAwesomeApp" -- Will error due to the character limit being ex
 
 ### Updating
 Updating an App is the same procedure as uploading it. All you have to do is make sure the name of the App is persistent and that you are logged into the same account as the first time you uploaded it. Otherwise it will upload it as a new App with a different appname and ID under the account that uploaded it. Users will have to download the update manually, but you are free to notify them to update if you want.
+
+
+[Continue to Policy and guidelines](https://github.com/KredeGC/GPhone/wiki/Policy-and-guidelines)
