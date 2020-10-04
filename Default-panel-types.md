@@ -35,6 +35,7 @@ Panel:OnChange( bool )                         -- Called when the user clicks on
 ## `scroll`
 The scroll panel is useful when an App contains many panels bunked on top of each other.
 This panel changes the y-position of its child panels when `OnScroll( num )` is called.
+The panel automatically changes height based on the size of the child panels it has.
 ```lua
 Panel:SetScrollSpeed( float )                  -- Sets the scrolling speed of the panel
 float = Panel:GetScrollSpeed()                 -- Gets the scrolling speed of the panel
@@ -49,12 +50,24 @@ string = Panel:GetText()                       -- Returns the current text
 
 Panel:SetFont( font )                          -- Sets the font
 font = Panel:GetFont()                         -- Returns the font
+
+Panel:SetAlignment( hor, ver )                 -- Sets the alignment of the text (uses the TEXT_ALIGN_* enums)
+hor,ver = Panel:GetAlignment()                 -- Gets the alignment of the text
+
+Panel:SetForeColor( color )                    -- Set the text color
+color = Panel:GetForeColor()                   -- Gets the text color
+
+Panel:SetBackColor( color )                    -- Set the background color
+color = Panel:GetBackColor()                   -- Gets the background color
+
+Panel:SetSelectionColor( color )               -- Set the selection color
+color = Panel:GetSelectionColor()              -- Gets the selection color
 ```
 The textentry also has 3 callback functions.
 ```lua
 Panel:OnEnter( string )                        -- Called when the player presses enter
 Panel:OnChange( string )                       -- Called when the textinput changes
-Panel:OnCancel()                                -- Called when the player cancels the input
+Panel:OnCancel()                               -- Called when the player cancels the input
 ```
 
 ## `html`
@@ -65,7 +78,8 @@ dhtml = Panel:GetHTML()                        -- Returns the DHTML panel of thi
 ```
 
 ## `video`
-The video panel creates a web-based video player with audio that changes with volume setting. It's somewhat based on the [`html`](https://github.com/KredeGC/GPhone/wiki/Panel-types#html) panel
+The video panel creates a web-based video player with audio that changes with volume setting. It's somewhat based on the [`html`](https://github.com/KredeGC/GPhone/wiki/Panel-types#html) panel.
+The panel is quite slow, due to the fact that it copies the entirety of the video into a browser to display.
 ```lua
 Panel:Open( path )                             -- Needs to be called after setting the size of the panel. Only ".mp4" and ".webm" extensions are supported
 ```
