@@ -8,7 +8,7 @@ APP.Name        = "TestApp"                       -- The name of the App
 APP.Author      = "TesterChester"                 -- The author's name
 APP.Negative    = false                           -- Whether the App should use negative top-colors or not
 APP.Icon        = "https://example.com/icon.png"  -- The icon. Can point to a local file or an online file
-function APP.Run( frame, w, h, ratio )            -- Called when the App is first opened (frame, width, height, aspect ratio)
+function APP.Run( frame, w, h, ratio )            -- Called when the App is first opened (frame, width, height, resolution ratio)
     function frame:Paint( x, y, w, h )
         draw.RoundedBox( 0, 0, 0, w, h, Color( 200, 200, 200, 255 ) )
     end
@@ -37,6 +37,7 @@ hook.Add("GPhonePreRenderTopbar", "TopbarBackgroundTest", function(w, h) -- Draw
 end)
 ```
 
-This App obviously doesn't do that much, but you could practially do anything GLua allows if you are willing to put in the work.
+Congrats. You now have an app with a green button that turns red once clicked. It also overrides the top-bar with a green color.
+This App obviously isn't that helpful, but you could practially do anything GLua allows if you are willing to put in the work.
 
 The default Apps can be found [here](https://github.com/KredeGC/GPhone/tree/master/lua/gpapps) if you want to read through them and see how they work.
